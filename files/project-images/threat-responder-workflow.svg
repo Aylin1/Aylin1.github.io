@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="660" viewBox="0 0 1400 660" fill="none">
+  <defs>
+    <linearGradient id="background" x1="20" y1="0" x2="1380" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102338"/>
+      <stop offset="1" stop-color="#1E3A55"/>
+    </linearGradient>
+    <linearGradient id="analysis" x1="420" y1="160" x2="850" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="shadow" x="35" y="115" width="1330" height="330" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="8"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.06 0 0 0 0 0.1 0 0 0 0 0.2 0 0 0 0.12 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="660" rx="28" fill="url(#background)"/>
+  <text x="64" y="66" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="29" font-weight="800" letter-spacing="1.5">UNIVERSAL THREAT RESPONDER</text>
+  <text x="64" y="104" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">Email and document triage · uncertainty-aware decisions · human review for uncertain cases</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="150" width="250" height="260" rx="20" fill="white"/>
+    <rect x="392" y="150" width="490" height="260" rx="20" fill="url(#analysis)"/>
+    <rect x="960" y="150" width="376" height="260" rx="20" fill="white"/>
+  </g>
+
+  <circle cx="189" cy="226" r="37" fill="#DBEAFE"/>
+  <path d="M168 214H210V241H168V214Z" stroke="#1D4ED8" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M169 216L189 232L209 216" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="189" y="293" text-anchor="middle" fill="#0F172A" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="750">Email / document</text>
+  <text x="189" y="327" text-anchor="middle" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="17">Text, PDF, or scanned file</text>
+  <rect x="119" y="350" width="140" height="34" rx="17" fill="#EFF6FF"/>
+  <text x="189" y="373" text-anchor="middle" fill="#1D4ED8" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">OCR when needed</text>
+
+  <text x="637" y="194" text-anchor="middle" fill="#DBEAFE" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" letter-spacing="1.4">THREAT ANALYSIS</text>
+  <rect x="432" y="220" width="196" height="64" rx="12" fill="white" fill-opacity="0.14"/>
+  <rect x="646" y="220" width="196" height="64" rx="12" fill="white" fill-opacity="0.14"/>
+  <rect x="432" y="300" width="196" height="64" rx="12" fill="white" fill-opacity="0.14"/>
+  <rect x="646" y="300" width="196" height="64" rx="12" fill="white" fill-opacity="0.14"/>
+  <circle cx="458" cy="252" r="8" fill="#93C5FD"/>
+  <circle cx="672" cy="252" r="8" fill="#99F6E4"/>
+  <circle cx="458" cy="332" r="8" fill="#FDE68A"/>
+  <circle cx="672" cy="332" r="8" fill="#C4B5FD"/>
+  <text x="478" y="248" fill="white" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">XGBoost</text>
+  <text x="478" y="270" fill="#DBEAFE" font-family="Inter, Segoe UI, sans-serif" font-size="14">Classification</text>
+  <text x="692" y="248" fill="white" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">RAG</text>
+  <text x="692" y="270" fill="#CCFBF1" font-family="Inter, Segoe UI, sans-serif" font-size="14">Retrieved context</text>
+  <text x="478" y="328" fill="white" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">Local LLM</text>
+  <text x="478" y="350" fill="#FEF3C7" font-family="Inter, Segoe UI, sans-serif" font-size="14">Reasoning</text>
+  <text x="692" y="328" fill="white" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">Conformal</text>
+  <text x="692" y="350" fill="#EDE9FE" font-family="Inter, Segoe UI, sans-serif" font-size="14">Uncertainty estimate</text>
+
+  <text x="1148" y="194" text-anchor="middle" fill="#0F172A" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" letter-spacing="1.1">CONFIDENCE-AWARE ROUTING</text>
+  <rect x="990" y="220" width="316" height="70" rx="12" fill="#DCFCE7"/>
+  <rect x="990" y="306" width="316" height="70" rx="12" fill="#FEF3C7"/>
+  <circle cx="1020" cy="255" r="11" fill="#16A34A"/>
+  <path d="M1014 255L1018 259L1026 250" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1020" cy="341" r="11" fill="#D97706"/>
+  <path d="M1020 335V342M1020 347V348" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="1042" y="251" fill="#166534" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">Confident agreement</text>
+  <text x="1042" y="274" fill="#166534" font-family="Inter, Segoe UI, sans-serif" font-size="15">Automatic handling</text>
+  <text x="1042" y="337" fill="#92400E" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="750">Uncertain / conflicting</text>
+  <text x="1042" y="360" fill="#92400E" font-family="Inter, Segoe UI, sans-serif" font-size="15">Quarantine for human review</text>
+
+  <path d="M326 280H376" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M366 270L378 280L366 290" stroke="#2563EB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M894 280H944" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M934 270L946 280L934 290" stroke="#2563EB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="64" y="472" fill="#86EFAC" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">EVALUATION SNAPSHOT</text>
+  <g>
+    <rect x="64" y="492" width="390" height="102" rx="16" fill="white" stroke="#DCE5F0"/>
+    <rect x="474" y="492" width="410" height="102" rx="16" fill="white" stroke="#DCE5F0"/>
+    <rect x="904" y="492" width="432" height="102" rx="16" fill="white" stroke="#DCE5F0"/>
+    <text x="92" y="540" fill="#1D4ED8" font-family="Inter, Segoe UI, sans-serif" font-size="32" font-weight="800">3,960</text>
+    <text x="92" y="570" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="16">emails evaluated</text>
+    <text x="502" y="540" fill="#0F766E" font-family="Inter, Segoe UI, sans-serif" font-size="32" font-weight="800">76% · 97%</text>
+    <text x="502" y="570" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="16">auto-handled · accuracy</text>
+    <text x="932" y="540" fill="#7C3AED" font-family="Inter, Segoe UI, sans-serif" font-size="32" font-weight="800">4.6% → 0.6%</text>
+    <text x="932" y="570" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="16">threat-miss rate vs. ML-only baseline</text>
+  </g>
+  <text x="64" y="632" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="600">Python · XGBoost · conformal uncertainty · RAG · local LLM · OCR</text>
+</svg>

@@ -35,8 +35,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-listing/list.min.js"></script>
-<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -72,66 +70,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
 
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
 
-    const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-recent-posts'] = new List('listing-recent-posts', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
-
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -140,11 +81,6 @@ window.Quarto = {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Aylin Gülüm</span>
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -155,32 +91,14 @@ window.Quarto = {
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">About</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
-        <li>
-    <a class="dropdown-item" href="./index.html#experience">
- <span class="dropdown-text">Experience</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#professional-experience"> 
+<span class="menu-text">Experience</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./index.html#education">
- <span class="dropdown-text">Education</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#education"> 
+<span class="menu-text">Education</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Projects</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
-        <li>
-    <a class="dropdown-item" href="./index.html#projects">
- <span class="dropdown-text">Research Projects</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item">
     <a class="nav-link" href="./index.html#contact"> 
 <span class="menu-text">Contact</span></a>
@@ -193,7 +111,7 @@ window.Quarto = {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://linkedin.com/in/aylin-gulum" target="_blank"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/aylingulum" target="_blank"> <i class="bi bi-linkedin" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -230,7 +148,7 @@ window.Quarto = {
   </div>
 </header>
     <div class="about-links">
-  <a href="mailto:aylinglm@proton.me" class="about-link" rel="" target="_blank">
+  <a href="mailto:aylinglm@pm.me" class="about-link" rel="" target="_blank">
     <i class="bi bi-envelope"></i>
      <span class="about-link-text">E-mail</span>
   </a>
@@ -238,7 +156,7 @@ window.Quarto = {
     <i class="bi bi-github"></i>
      <span class="about-link-text">GitHub</span>
   </a>
-  <a href="https://linkedin.com/in/aylin-gulum" class="about-link" rel="" target="_blank">
+  <a href="https://www.linkedin.com/in/aylingulum" class="about-link" rel="" target="_blank">
     <i class="bi bi-linkedin"></i>
      <span class="about-link-text">LinkedIn</span>
   </a>
@@ -247,41 +165,164 @@ window.Quarto = {
   <div class="about-contents"><div id="hero-heading">
 <section id="hi-im-aylin" class="level2">
 <h2 data-anchor-id="hi-im-aylin">👋 Hi, I’m Aylin</h2>
-<p>I am a <strong>Data Scientist / ML Engineer</strong> with experience building Python- and SQL-based analytics pipelines and machine-learning workflows. My work spans customer segmentation, time-series analytics, data-quality validation, computer vision, fault detection, and LLM/RAG-based decision support. I collaborate with business, research, and client teams to turn questions into clear analyses and actionable findings.</p>
+<p>I am a <strong>Data Scientist / ML Engineer</strong> with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.</p>
+<div class="profile-meta">
+<p><span>Data Science</span> <span>Machine Learning</span></p>
+</div>
 <hr>
 </section>
 <section id="projects" class="level2">
-<h2 data-anchor-id="projects">🔬 Projects</h2>
-<section id="universal-threat-responder" class="level3">
-<h3 data-anchor-id="universal-threat-responder">Universal Threat Responder</h3>
+<h2 data-anchor-id="projects">Projects</h2>
+<div class="project-list">
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">
+Universal Threat Responder · AI Security
+</p>
+<h3>
+AI Email Threat Triage
+</h3>
+<p>
+A Python decision-support system that analyzes suspicious emails and documents using machine learning, retrieval, and local LLM reasoning.
+</p>
+</div>
+<figure class="project-figure figure">
+<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer"><img src="files/project-images/threat-responder-workflow.svg" alt="Universal Threat Responder workflow: email and document input goes through OCR, XGBoost, RAG, local LLM reasoning, and confidence-aware routing to automatic handling or human review" class="figure-img"></a>
+<figcaption>
+System overview: document intake, threat analysis, and confidence-aware routing.
+</figcaption>
+</figure>
+<div class="project-copy project-details">
 <ul>
-<li>Built a Python threat-triage pipeline combining machine learning, conformal uncertainty, information retrieval, and local LLM reasoning.</li>
-<li>Added human review for ambiguous predictions and ML/LLM disagreements, with a locally hosted browser dashboard.</li>
-<li>Evaluated the system on <strong>3,960 emails</strong>: it automatically handled <strong>76%</strong> of cases at <strong>97% accuracy</strong> and reduced the threat-miss rate from <strong>4.6% to 0.6%</strong> versus the ML-only baseline.</li>
+<li>
+Combined XGBoost classification, conformal uncertainty, RAG, and local LLM reasoning in one workflow.
+</li>
+<li>
+Designed human review routing to quarantine uncertain predictions and ML/LLM conflicts.
+</li>
+<li>
+On 3,960 evaluated emails, auto-handled 76% at 97% accuracy and reduced threat misses from 4.6% to 0.6% versus an ML-only baseline.
+</li>
+<li>
+Added OCR for PDFs and scans, a Streamlit dashboard, Docker services, automated tests, and evaluation/monitoring for classification, calibration, and routing.
+</li>
 </ul>
-</section>
-<section id="railway-semantic-segmentation-railsem19" class="level3">
-<h3 data-anchor-id="railway-semantic-segmentation-railsem19">Railway Semantic Segmentation (RailSem19)</h3>
+<p><a class="project-link" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
+</div>
+</article>
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">
+RailSem19 · Computer Vision
+</p>
+<h3>
+Railway Vegetation Segmentation
+</h3>
+<p>
+Can trackside vegetation be mapped from railway images? This RailSem19 study compares pretrained HRNet segmentation with text-prompted LangSAM for infrastructure monitoring.
+</p>
+</div>
+<figure class="project-figure railway-figure figure">
+<div class="railway-showcase">
+<div class="railway-showcase-header">
+<div>
+<p class="railway-showcase-kicker">
+RailSem19 · LangSAM
+</p>
+<p class="railway-showcase-title">
+Vegetation mask comparison · sample 5
+</p>
+</div>
+<div class="railway-metrics">
+<div class="railway-metric">
+<strong>0.9224</strong><span>Sample IoU</span>
+</div>
+<div class="railway-metric">
+<strong>0.62</strong><span>Project average IoU</span>
+</div>
+</div>
+</div>
+<div class="railway-visuals">
+<div class="railway-panel">
+<img src="files/project-images/railway-sample5-original.png" alt="Original RailSem19 railway scene from sample 5" class="figure-img">
+<p>
+Input scene
+</p>
+</div>
+<div class="railway-panel">
+<img src="files/project-images/railway-sample5-groundtruth-overlay.png" alt="Human-annotated vegetation mask highlighted in green over the original railway scene" class="figure-img">
+<p>
+Ground truth · green overlay
+</p>
+</div>
+<div class="railway-panel">
+<img src="files/project-images/railway-sample5-langsam-overlay.png" alt="LangSAM-predicted vegetation mask highlighted in cyan over the original railway scene" class="figure-img">
+<p>
+LangSAM prediction · cyan overlay
+</p>
+</div>
+</div>
+</div>
+<figcaption>
+Best-scoring validation example. Ground truth and prediction are overlaid on the same scene; project-average IoU is 0.62, and results vary across scenes.
+</figcaption>
+</figure>
+<div class="project-copy project-details">
 <ul>
-<li>Compared pretrained HRNet and LangSAM zero-shot segmentation for vegetation detection in railway imagery, achieving <strong>0.62 average IoU</strong>.</li>
-<li>Explored a monitoring pipeline combining image analysis, GPS metadata, and severity-based maintenance alerts.</li>
+<li>
+Compared predicted vegetation masks with human-annotated ground truth using intersection over union (IoU).
+</li>
+<li>
+LangSAM achieved 0.62 average IoU, with large variation across scenes; the selected examples show both strong and failed predictions.
+</li>
+<li>
+Designed a conceptual monitoring pipeline combining image results, GPS context, and severity-based alerts; this is a proposed workflow, not a deployed system.
+</li>
 </ul>
-</section>
-<section id="secom-equipment-fault-detection" class="level3">
-<h3 data-anchor-id="secom-equipment-fault-detection">SECOM Equipment Fault Detection</h3>
+<p><a class="project-link" href="https://github.com/Aylin1/Railsem19" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
+</div>
+</article>
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">
+Tweet NLP · Hate Speech / Offensive Language / Neither
+</p>
+<h3>
+Tweet Hate-Speech Classification
+</h3>
+<p>
+An NLP study comparing models that classify tweets as Hate speech, Offensive language, or Neither, with a local Flask demo for exploring model scores.
+</p>
+</div>
+<figure class="project-figure figure">
+<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer"><img src="files/project-images/tweet-model-comparison.svg" alt="Validation and held-out test macro-F1 scores for five tweet classification models; DistilBERT leads validation at 79.5% and is selected for the optional demo mode" class="figure-img"></a>
+<figcaption>
+Model comparison across a shared stratified split. DistilBERT led validation macro-F1 (79.5%) and is available in the optional best-model demo mode.
+</figcaption>
+</figure>
+<div class="project-copy project-details">
 <ul>
-<li>Prepared high-dimensional semiconductor sensor data, selected features, and reduced dimensionality.</li>
-<li>Built and compared Logistic Regression, Random Forest, and SVM models with hyperparameter optimization, considering class imbalance and generalization.</li>
+<li>
+Evaluated 24,783 labeled tweets on a shared stratified train/validation/test split (seed 42), comparing two Naive Bayes models, balanced logistic regression, DistilBERT, and RoBERTa.
+</li>
+<li>
+DistilBERT led validation macro-F1 at 79.5% and is selected in the optional best-model demo mode; the default demo uses balanced logistic regression.
+</li>
+<li>
+On the held-out test set, DistilBERT achieved 91.4% accuracy and 78.1% macro-F1. RoBERTa scored 91.5% accuracy and 77.5% macro-F1; balanced logistic regression scored 89.1% and 74.8%.
+</li>
+<li>
+The demo shows the active model and relative scores for each class. It is an educational project, not a moderation or decision-making system.
+</li>
 </ul>
-</section>
-<section id="forest-segmentation-m.sc.-thesis" class="level3">
-<h3 data-anchor-id="forest-segmentation-m.sc.-thesis">Forest Segmentation (M.Sc. Thesis)</h3>
-<p><em>Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data</em></p>
+<p><a class="project-link" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
+</div>
+</article>
+</div>
 <hr>
 </section>
-</section>
 <section id="professional-experience" class="level2">
-<h2 data-anchor-id="professional-experience">💼 Professional Experience</h2>
+<h2 data-anchor-id="professional-experience">Professional Experience</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -307,15 +348,15 @@ window.Quarto = {
 <tr class="even">
 <td style="text-align: left;">Data Analyst (Full-time)</td>
 <td style="text-align: left;"><strong>ADHOC Research &amp; Consultancy</strong> (Istanbul)</td>
-<td style="text-align: left;">Jan 2019 – Feb 2021</td>
-<td style="text-align: left;">Delivered client reports, validated survey data, created visualizations, and translated findings into recommendations</td>
+<td style="text-align: left;">Jan 2019 – Feb 2022</td>
+<td style="text-align: left;">Delivered analytical reports for public and private sector clients, validated survey data, and translated findings into recommendations</td>
 </tr>
 </tbody>
 </table>
 <hr>
 </section>
 <section id="technical-toolkit" class="level2">
-<h2 data-anchor-id="technical-toolkit">🛠️ Technical Toolkit</h2>
+<h2 data-anchor-id="technical-toolkit">Technical Toolkit</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -338,37 +379,37 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>ML &amp; AI</strong></td>
-<td style="text-align: left;">Predictive modeling, classification, regression, clustering, anomaly detection, LLM/RAG systems</td>
+<td style="text-align: left;">Predictive modeling, classification, regression, clustering and segmentation, model calibration, NLP, conformal prediction, LLM/RAG systems</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Data Engineering</strong></td>
-<td style="text-align: left;">ETL, automated pipelines, data parsing and validation, preprocessing, feature engineering, unit testing</td>
+<td style="text-align: left;">ETL, automated pipelines, data parsing and validation, preprocessing, audit logging, unit testing</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Frameworks &amp; Tools</strong></td>
-<td style="text-align: left;">pandas, NumPy, scikit-learn, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, GCP, MySQL, Tableau, Grafana, Streamlit, Flask, dbt</td>
+<td style="text-align: left;">pandas, NumPy, scikit-learn, XGBoost, OpenCV, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, MySQL, Tableau, Grafana, Streamlit, Flask, Docker, Milvus, Git/GitHub</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Spoken Languages</strong></td>
-<td style="text-align: left;">English (C1), German (A2), Turkish (Native)</td>
+<td style="text-align: left;">English (Fluent), German (Basic), Turkish (Native)</td>
 </tr>
 </tbody>
 </table>
 <hr>
 </section>
 <section id="education" class="level2">
-<h2 data-anchor-id="education">📖 Education</h2>
-<p><strong>M.Sc., Project Management &amp; Data Science</strong> | <em>HTW Berlin, Germany</em> | Oct 2022 – May 2025<br> <strong>B.Sc., Molecular Biology and Genetics</strong> | <em>Boğaziçi University, Istanbul, Turkey</em> | Sep 2011 – Jan 2019</p>
+<h2 data-anchor-id="education">Education</h2>
+<p><strong>M.Sc., Project Management and Data Science</strong> | <em>HTW Berlin, Germany</em> | Oct 2022 – May 2025<br> <em>Thesis: Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data</em><br> <strong>B.Sc., Molecular Biology and Genetics</strong> | <em>Boğaziçi University, Istanbul, Turkey</em> | Sep 2011 – Jan 2019</p>
 <hr>
 </section>
 <section id="contact" class="level2">
 <h2 data-anchor-id="contact">Contact</h2>
 <p>Email: <script type="text/javascript">
 <!--
-h='&#112;&#114;&#x6f;&#116;&#x6f;&#110;&#46;&#x6d;&#x65;';a='&#64;';n='&#x61;&#x79;&#108;&#x69;&#110;&#x67;&#108;&#x6d;';e=n+a+h;
+h='&#112;&#x6d;&#46;&#x6d;&#x65;';a='&#64;';n='&#x61;&#x79;&#108;&#x69;&#110;&#x67;&#108;&#x6d;';e=n+a+h;
 document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\/'+'a'+'>');
 // -->
-</script><noscript>aylinglm at proton dot me</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://linkedin.com/in/aylin-gulum">LinkedIn</a></p>
+</script><noscript>aylinglm at pm dot me</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://www.linkedin.com/in/aylingulum">LinkedIn</a></p>
 <hr>
 </section>
 </div></div>
@@ -378,13 +419,7 @@ document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\
 
 
 
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-recent-posts">
-<div class="list grid quarto-listing-cols-3">
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {

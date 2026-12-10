@@ -6,19 +6,9 @@ title-block-banner: false
 
 <center>
 
-**Quarto Academic**
+**Aylin Gülüm**
 
-School
-
-College
-
-University
-
-Address: 
-
-Phone: 
-
-E-mail: 
+E-mail: [aylinglm@pm.me](mailto:aylinglm@pm.me)
 
 
 </center>

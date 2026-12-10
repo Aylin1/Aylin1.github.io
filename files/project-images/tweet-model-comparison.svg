@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300" role="img" aria-labelledby="title description">
+  <title id="title">Five-model tweet classification comparison</title>
+  <desc id="description">Validation and held-out test macro-F1 scores for two Naive Bayes models, balanced logistic regression, DistilBERT, and RoBERTa. DistilBERT has the highest validation macro-F1 and is selected for the optional best-model demo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102338"/>
+      <stop offset="1" stop-color="#1e3a55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="300" rx="22" fill="url(#background)"/>
+  <text x="42" y="34" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="800" letter-spacing="1.1">FIVE-MODEL TWEET CLASSIFICATION</text>
+  <text x="42" y="57" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="13">Validation macro-F1 selects the model; test macro-F1 is reported separately</text>
+  <rect x="955" y="23" width="12" height="12" rx="3" fill="#60a5fa"/>
+  <text x="976" y="34" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Validation</text>
+  <rect x="1075" y="23" width="12" height="12" rx="3" fill="#0d9488"/>
+  <text x="1096" y="34" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Held-out test</text>
+  <line x1="42" y1="70" x2="1358" y2="70" stroke="#466079"/>
+  <g stroke="#466079" stroke-dasharray="3 5">
+    <line x1="370" y1="80" x2="370" y2="264"/>
+    <line x1="535" y1="80" x2="535" y2="264"/>
+    <line x1="700" y1="80" x2="700" y2="264"/>
+    <line x1="865" y1="80" x2="865" y2="264"/>
+    <line x1="1030" y1="80" x2="1030" y2="264"/>
+  </g>
+  <g fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="10">
+    <text x="367" y="78">0</text>
+    <text x="530" y="78">25</text>
+    <text x="695" y="78">50</text>
+    <text x="860" y="78">75</text>
+    <text x="1021" y="78">100%</text>
+  </g>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <rect x="34" y="82" width="1332" height="35" rx="8" fill="#ffffff" fill-opacity="0.72"/>
+    <text x="50" y="104" fill="#334155" font-size="13" font-weight="650">Multinomial Naive Bayes</text>
+    <text x="320" y="96" fill="#64748b" font-size="10" font-weight="700">VAL</text>
+    <rect x="370" y="87" width="402.6" height="9" rx="4.5" fill="#60a5fa"/>
+    <text x="781" y="96" fill="#334155" font-size="11" font-weight="700">61.0%</text>
+    <text x="320" y="110" fill="#64748b" font-size="10" font-weight="700">TEST</text>
+    <rect x="370" y="101" width="407.9" height="9" rx="4.5" fill="#0d9488"/>
+    <text x="786" y="110" fill="#334155" font-size="11" font-weight="700">61.8%</text>
+
+    <rect x="34" y="119" width="1332" height="35" rx="8" fill="#ffffff" fill-opacity="0.72"/>
+    <text x="50" y="141" fill="#334155" font-size="13" font-weight="650">One-vs-Rest Naive Bayes</text>
+    <text x="320" y="133" fill="#64748b" font-size="10" font-weight="700">VAL</text>
+    <rect x="370" y="124" width="405.2" height="9" rx="4.5" fill="#60a5fa"/>
+    <text x="784" y="133" fill="#334155" font-size="11" font-weight="700">61.4%</text>
+    <text x="320" y="147" fill="#64748b" font-size="10" font-weight="700">TEST</text>
+    <rect x="370" y="138" width="417.1" height="9" rx="4.5" fill="#0d9488"/>
+    <text x="796" y="147" fill="#334155" font-size="11" font-weight="700">63.2%</text>
+
+    <rect x="34" y="156" width="1332" height="35" rx="8" fill="#ffffff" fill-opacity="0.72"/>
+    <text x="50" y="178" fill="#334155" font-size="13" font-weight="650">Balanced logistic regression</text>
+    <text x="320" y="170" fill="#64748b" font-size="10" font-weight="700">VAL</text>
+    <rect x="370" y="161" width="485.8" height="9" rx="4.5" fill="#60a5fa"/>
+    <text x="865" y="170" fill="#334155" font-size="11" font-weight="700">73.6%</text>
+    <text x="320" y="184" fill="#64748b" font-size="10" font-weight="700">TEST</text>
+    <rect x="370" y="175" width="493.7" height="9" rx="4.5" fill="#0d9488"/>
+    <text x="873" y="184" fill="#334155" font-size="11" font-weight="700">74.8%</text>
+
+    <rect x="34" y="193" width="1332" height="35" rx="8" fill="#e0f2f1"/>
+    <text x="50" y="215" fill="#0f766e" font-size="13" font-weight="800">DistilBERT</text>
+    <rect x="137" y="201" width="103" height="18" rx="9" fill="#ccfbf1"/>
+    <text x="148" y="214" fill="#0f766e" font-size="9" font-weight="800" letter-spacing="0.4">DEMO MODEL</text>
+    <text x="320" y="207" fill="#64748b" font-size="10" font-weight="700">VAL</text>
+    <rect x="370" y="198" width="524.7" height="9" rx="4.5" fill="#60a5fa"/>
+    <text x="904" y="207" fill="#0f766e" font-size="11" font-weight="800">79.5%</text>
+    <text x="320" y="221" fill="#64748b" font-size="10" font-weight="700">TEST</text>
+    <rect x="370" y="212" width="515.5" height="9" rx="4.5" fill="#0d9488"/>
+    <text x="895" y="221" fill="#0f766e" font-size="11" font-weight="800">78.1%</text>
+
+    <rect x="34" y="230" width="1332" height="35" rx="8" fill="#ffffff" fill-opacity="0.72"/>
+    <text x="50" y="252" fill="#334155" font-size="13" font-weight="650">RoBERTa</text>
+    <text x="320" y="244" fill="#64748b" font-size="10" font-weight="700">VAL</text>
+    <rect x="370" y="235" width="512.8" height="9" rx="4.5" fill="#60a5fa"/>
+    <text x="893" y="244" fill="#334155" font-size="11" font-weight="700">77.7%</text>
+    <text x="320" y="258" fill="#64748b" font-size="10" font-weight="700">TEST</text>
+    <rect x="370" y="249" width="511.5" height="9" rx="4.5" fill="#0d9488"/>
+    <text x="892" y="258" fill="#334155" font-size="11" font-weight="700">77.5%</text>
+  </g>
+  <text x="42" y="286" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="11">One seeded holdout evaluation · the dataset is class-imbalanced, so macro-F1 complements accuracy.</text>
+</svg>

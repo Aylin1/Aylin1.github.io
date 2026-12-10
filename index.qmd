@@ -2,7 +2,6 @@
 # Site metadata
 title: "Aylin Gülüm"
 description-meta: "Data Scientist and ML Engineer working across analytics, computer vision, and LLM/RAG systems."
-# image: "files/images/placeholder4.JPG"  <-- Commented out
 page-navigation: false
 toc: false
 #sidebar: false
@@ -15,7 +14,7 @@ about:
   links:
   - icon: envelope
     text: E-mail
-    href: mailto:aylinglm@proton.me
+    href: mailto:aylinglm@pm.me
     target: _blank
   - icon: github
     text: GitHub
@@ -23,88 +22,133 @@ about:
     target: _blank
   - icon: linkedin
     text: LinkedIn
-    href: https://linkedin.com/in/aylin-gulum
+    href: https://www.linkedin.com/in/aylingulum
     target: _blank
 
-
-listing:   # Comment the listing section and delete corresponding lines in the index.qmd file to remove the recent posts
-  - id: recent-posts
-    contents: 
-      - posts
-      - posts/post-links.yml
-    exclude:
-      title: ""
-    type: grid
-    max-items: 3
-#    image-height: 150px
-    page-size: 3 #set same as max-times to remove the page number setting
-    fields: [image, date, title, subtitle]
-    max-description-length: 75
-    sort: 
-      - "date desc"
-      - "title asc"
 ---
 
 :::{#hero-heading}
 
 ## 👋 Hi, I'm Aylin
 
-I am a **Data Scientist / ML Engineer** with experience building Python- and SQL-based analytics pipelines and machine-learning workflows. My work spans customer segmentation, time-series analytics, data-quality validation, computer vision, fault detection, and LLM/RAG-based decision support. I collaborate with business, research, and client teams to turn questions into clear analyses and actionable findings.
+I am a **Data Scientist / ML Engineer** with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.
+
+<div class="profile-meta">
+  <span>Data Science</span>
+  <span>Machine Learning</span>
+</div>
 
 ---
 
-## 🔬 Projects
+## Projects
 
-### Universal Threat Responder
-- Built a Python threat-triage pipeline combining machine learning, conformal uncertainty, information retrieval, and local LLM reasoning.
-- Added human review for ambiguous predictions and ML/LLM disagreements, with a locally hosted browser dashboard.
-- Evaluated the system on **3,960 emails**: it automatically handled **76%** of cases at **97% accuracy** and reduced the threat-miss rate from **4.6% to 0.6%** versus the ML-only baseline.
-
-### Railway Semantic Segmentation (RailSem19)
-- Compared pretrained HRNet and LangSAM zero-shot segmentation for vegetation detection in railway imagery, achieving **0.62 average IoU**.
-- Explored a monitoring pipeline combining image analysis, GPS metadata, and severity-based maintenance alerts.
-
-### SECOM Equipment Fault Detection
-- Prepared high-dimensional semiconductor sensor data, selected features, and reduced dimensionality.
-- Built and compared Logistic Regression, Random Forest, and SVM models with hyperparameter optimization, considering class imbalance and generalization.
-
-### Forest Segmentation (M.Sc. Thesis)
-*Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data*
+<div class="project-list">
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">Universal Threat Responder · AI Security</p>
+<h3>AI Email Threat Triage</h3>
+<p>A Python decision-support system that analyzes suspicious emails and documents using machine learning, retrieval, and local LLM reasoning.</p>
+</div>
+<figure class="project-figure">
+<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer"><img src="files/project-images/threat-responder-workflow.svg" alt="Universal Threat Responder workflow: email and document input goes through OCR, XGBoost, RAG, local LLM reasoning, and confidence-aware routing to automatic handling or human review"></a>
+<figcaption>System overview: document intake, threat analysis, and confidence-aware routing.</figcaption>
+</figure>
+<div class="project-copy project-details">
+<ul>
+<li>Combined XGBoost classification, conformal uncertainty, RAG, and local LLM reasoning in one workflow.</li>
+<li>Designed human review routing to quarantine uncertain predictions and ML/LLM conflicts.</li>
+<li>On 3,960 evaluated emails, auto-handled 76% at 97% accuracy and reduced threat misses from 4.6% to 0.6% versus an ML-only baseline.</li>
+<li>Added OCR for PDFs and scans, a Streamlit dashboard, Docker services, automated tests, and evaluation/monitoring for classification, calibration, and routing.</li>
+</ul>
+<a class="project-link" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">RailSem19 · Computer Vision</p>
+<h3>Railway Vegetation Segmentation</h3>
+<p>Can trackside vegetation be mapped from railway images? This RailSem19 study compares pretrained HRNet segmentation with text-prompted LangSAM for infrastructure monitoring.</p>
+</div>
+<figure class="project-figure railway-figure">
+<div class="railway-showcase">
+<div class="railway-showcase-header">
+<div><p class="railway-showcase-kicker">RailSem19 · LangSAM</p><p class="railway-showcase-title">Vegetation mask comparison · sample 5</p></div>
+<div class="railway-metrics"><div class="railway-metric"><strong>0.9224</strong><span>Sample IoU</span></div><div class="railway-metric"><strong>0.62</strong><span>Project average IoU</span></div></div>
+</div>
+<div class="railway-visuals">
+<div class="railway-panel"><img src="files/project-images/railway-sample5-original.png" alt="Original RailSem19 railway scene from sample 5"><p>Input scene</p></div>
+<div class="railway-panel"><img src="files/project-images/railway-sample5-groundtruth-overlay.png" alt="Human-annotated vegetation mask highlighted in green over the original railway scene"><p>Ground truth · green overlay</p></div>
+<div class="railway-panel"><img src="files/project-images/railway-sample5-langsam-overlay.png" alt="LangSAM-predicted vegetation mask highlighted in cyan over the original railway scene"><p>LangSAM prediction · cyan overlay</p></div>
+</div>
+</div>
+<figcaption>Best-scoring validation example. Ground truth and prediction are overlaid on the same scene; project-average IoU is 0.62, and results vary across scenes.</figcaption>
+</figure>
+<div class="project-copy project-details">
+<ul>
+<li>Compared predicted vegetation masks with human-annotated ground truth using intersection over union (IoU).</li>
+<li>LangSAM achieved 0.62 average IoU, with large variation across scenes; the selected examples show both strong and failed predictions.</li>
+<li>Designed a conceptual monitoring pipeline combining image results, GPS context, and severity-based alerts; this is a proposed workflow, not a deployed system.</li>
+</ul>
+<a class="project-link" href="https://github.com/Aylin1/Railsem19" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+<article class="project-card">
+<div class="project-copy project-intro">
+<p class="project-kicker">Tweet NLP · Hate Speech / Offensive Language / Neither</p>
+<h3>Tweet Hate-Speech Classification</h3>
+<p>An NLP study comparing models that classify tweets as Hate speech, Offensive language, or Neither, with a local Flask demo for exploring model scores.</p>
+</div>
+<figure class="project-figure">
+<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer"><img src="files/project-images/tweet-model-comparison.svg" alt="Validation and held-out test macro-F1 scores for five tweet classification models; DistilBERT leads validation at 79.5% and is selected for the optional demo mode"></a>
+<figcaption>Model comparison across a shared stratified split. DistilBERT led validation macro-F1 (79.5%) and is available in the optional best-model demo mode.</figcaption>
+</figure>
+<div class="project-copy project-details">
+<ul>
+<li>Evaluated 24,783 labeled tweets on a shared stratified train/validation/test split (seed 42), comparing two Naive Bayes models, balanced logistic regression, DistilBERT, and RoBERTa.</li>
+<li>DistilBERT led validation macro-F1 at 79.5% and is selected in the optional best-model demo mode; the default demo uses balanced logistic regression.</li>
+<li>On the held-out test set, DistilBERT achieved 91.4% accuracy and 78.1% macro-F1. RoBERTa scored 91.5% accuracy and 77.5% macro-F1; balanced logistic regression scored 89.1% and 74.8%.</li>
+<li>The demo shows the active model and relative scores for each class. It is an educational project, not a moderation or decision-making system.</li>
+</ul>
+<a class="project-link" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+</div>
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 | Role | Organization | Period | Key Contributions |
 | :--- | :--- | :--- | :--- |
 | Data Scientist (Part-time) | **The Mobility House GmbH** (Munich) | Dec 2023 – Sep 2024 | Developed customer-segmentation personas; built Python/SQL time-series pipelines; maintained KPI dashboards and communicated findings to stakeholders |
-| Data Analyst (Full-time) | **ADHOC Research & Consultancy** (Istanbul) | Jan 2019 – Feb 2021 | Delivered client reports, validated survey data, created visualizations, and translated findings into recommendations |
+| Data Analyst (Full-time) | **ADHOC Research & Consultancy** (Istanbul) | Jan 2019 – Feb 2022 | Delivered analytical reports for public and private sector clients, validated survey data, and translated findings into recommendations |
 
 ---
 
-## 🛠️ Technical Toolkit
+## Technical Toolkit
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
 | **Programming** | Python, SQL, R |
 | **Analytics & Statistics** | Descriptive and inferential statistics, experimental design, uncertainty quantification, KPI tracking, time-series analytics |
-| **ML & AI** | Predictive modeling, classification, regression, clustering, anomaly detection, LLM/RAG systems |
-| **Data Engineering** | ETL, automated pipelines, data parsing and validation, preprocessing, feature engineering, unit testing |
-| **Frameworks & Tools** | pandas, NumPy, scikit-learn, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, GCP, MySQL, Tableau, Grafana, Streamlit, Flask, dbt |
-| **Spoken Languages** | English (C1), German (A2), Turkish (Native) |
+| **ML & AI** | Predictive modeling, classification, regression, clustering and segmentation, model calibration, NLP, conformal prediction, LLM/RAG systems |
+| **Data Engineering** | ETL, automated pipelines, data parsing and validation, preprocessing, audit logging, unit testing |
+| **Frameworks & Tools** | pandas, NumPy, scikit-learn, XGBoost, OpenCV, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, MySQL, Tableau, Grafana, Streamlit, Flask, Docker, Milvus, Git/GitHub |
+| **Spoken Languages** | English (Fluent), German (Basic), Turkish (Native) |
 
 ---
 
-## 📖 Education
+## Education
 
-**M.Sc., Project Management & Data Science** | *HTW Berlin, Germany* | Oct 2022 – May 2025<br>
+**M.Sc., Project Management and Data Science** | *HTW Berlin, Germany* | Oct 2022 – May 2025<br>
+*Thesis: Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data*<br>
 **B.Sc., Molecular Biology and Genetics** | *Boğaziçi University, Istanbul, Turkey* | Sep 2011 – Jan 2019
 
 ---
 
 ## Contact {#contact}
 
-Email: [aylinglm@proton.me](mailto:aylinglm@proton.me) · [GitHub](https://github.com/Aylin1) · [LinkedIn](https://linkedin.com/in/aylin-gulum)
+Email: [aylinglm@pm.me](mailto:aylinglm@pm.me) · [GitHub](https://github.com/Aylin1) · [LinkedIn](https://www.linkedin.com/in/aylingulum)
 
 ---
 

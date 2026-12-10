@@ -1,21 +1,5 @@
 [
   {
-    "listing": "/pub-listing.html",
-    "items": []
-  },
-  {
-    "listing": "/posts.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
-    "items": []
-  },
-  {
-    "listing": "/people.html",
-    "items": []
-  },
-  {
     "listing": "/projects.html",
     "items": []
   }

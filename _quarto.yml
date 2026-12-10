@@ -20,19 +20,14 @@ website:
 
   navbar:
     background: light
+    title: false
     left:
       - text: Home
         href: index.qmd
-      - text: About
-        menu:
-          - text: Experience
-            href: index.qmd#experience
-          - text: Education
-            href: index.qmd#education
-      - text: Projects
-        menu:
-          - text: Research Projects
-            href: index.qmd#projects
+      - text: Experience
+        href: index.qmd#professional-experience
+      - text: Education
+        href: index.qmd#education
       - text: Contact
         href: index.qmd#contact
     right:
@@ -40,7 +35,7 @@ website:
         href: https://github.com/Aylin1
         target: _blank
       - icon: linkedin
-        href: https://linkedin.com/in/aylin-gulum
+        href: https://www.linkedin.com/in/aylingulum
         target: _blank
 
   page-footer:
@@ -58,6 +53,7 @@ website:
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
     fig-align: center
     code-copy: true
