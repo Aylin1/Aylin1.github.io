@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - reader-mode.js
 
 description-meta: "Aylin Gülüm - Data Scientist and ML Engineer"
 author-meta: "Aylin Gülüm"
@@ -9,11 +11,8 @@ website:
   title: "Aylin Gülüm"
   description: "Portfolio of Aylin Gülüm: data science, machine learning, computer vision, and LLM/RAG systems."
 
-  # Global Settings (Fixed Indentation)
-  reader-mode: true # Moved here! This was causing the crash
-  draft-mode: unlinked # Optional: Remove if not needed
-
-  # Search Configuration (Cleaned)
+  reader-mode: true
+  draft-mode: unlinked
   search:
     location: navbar
     type: textbox
@@ -24,10 +23,16 @@ website:
     left:
       - text: Home
         href: index.qmd
-      - text: Experience
-        href: index.qmd#professional-experience
-      - text: Education
-        href: index.qmd#education
+      - text: About
+        menu:
+          - text: Experience
+            href: index.qmd#professional-experience
+          - text: Education
+            href: index.qmd#education
+      - text: Projects
+        menu:
+          - text: Research Projects
+            href: index.qmd#projects
       - text: Contact
         href: index.qmd#contact
     right:
@@ -35,11 +40,10 @@ website:
         href: https://github.com/Aylin1
         target: _blank
       - icon: linkedin
-        href: https://www.linkedin.com/in/aylingulum
+        href: https://www.linkedin.com/in/aylingulum/
         target: _blank
 
   page-footer:
-    left: "[Aylin Gülüm](https://github.com/Aylin1)"
     center: "Built with Quarto"
     right:
       - icon: github
@@ -52,8 +56,11 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: lumen
     css: styles.css
+    include-in-header:
+      text: |
+        <script src="reader-mode.js" defer></script>
     toc: true
     fig-align: center
     code-copy: true

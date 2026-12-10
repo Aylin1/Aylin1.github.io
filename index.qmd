@@ -27,9 +27,9 @@ about:
 
 ---
 
-:::{#hero-heading}
+[E-mail](mailto:aylinglm@pm.me) · [GitHub](https://github.com/Aylin1) · [LinkedIn](https://www.linkedin.com/in/aylingulum/)
 
-## 👋 Hi, I'm Aylin
+## Data science, from analysis to action
 
 I am a **Data Scientist / ML Engineer** with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.
 
@@ -151,5 +151,3 @@ I am a **Data Scientist / ML Engineer** with experience in Python- and SQL-based
 Email: [aylinglm@pm.me](mailto:aylinglm@pm.me) · [GitHub](https://github.com/Aylin1) · [LinkedIn](https://www.linkedin.com/in/aylingulum)
 
 ---
-
-:::

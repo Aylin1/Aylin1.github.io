@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-85af4a7359a15c7365e59dee6eb8d557.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8edeb84f29607533210a5d5239abfb07.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -70,6 +70,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="reader-mode.js" defer=""></script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -91,14 +92,32 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html#professional-experience"> 
-<span class="menu-text">Experience</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./index.html#professional-experience">
+ <span class="dropdown-text">Experience</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html#education"> 
-<span class="menu-text">Education</span></a>
+        <li>
+    <a class="dropdown-item" href="./index.html#education">
+ <span class="dropdown-text">Education</span></a>
   </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Projects</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
+        <li>
+    <a class="dropdown-item" href="./index.html#projects">
+ <span class="dropdown-text">Research Projects</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./index.html#contact"> 
 <span class="menu-text">Contact</span></a>
@@ -111,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/aylingulum" target="_blank"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/aylingulum/" target="_blank"> <i class="bi bi-linkedin" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -133,11 +152,6 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
-
-
-
-
 <div class="quarto-about-trestles column-page">
   <div class="about-entity">
 <header id="title-block-header" class="quarto-title-block default">
@@ -162,9 +176,15 @@ ul.task-list li input[type="checkbox"] {
   </a>
 </div>
   </div>
-  <div class="about-contents"><div id="hero-heading">
-<section id="hi-im-aylin" class="level2">
-<h2 data-anchor-id="hi-im-aylin">👋 Hi, I’m Aylin</h2>
+  <div class="about-contents"><main class="content column-page" id="quarto-document-content">
+<p><script type="text/javascript">
+<!--
+h='&#112;&#x6d;&#46;&#x6d;&#x65;';a='&#64;';n='&#x61;&#x79;&#108;&#x69;&#110;&#x67;&#108;&#x6d;';e=n+a+h;
+document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+'&#x45;&#x2d;&#x6d;&#x61;&#x69;&#108;'+'<\/'+'a'+'>');
+// -->
+</script><noscript>E-mail (aylinglm at pm dot me)</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://www.linkedin.com/in/aylingulum/">LinkedIn</a></p>
+<section id="data-science-from-analysis-to-action" class="level2">
+<h2 data-anchor-id="data-science-from-analysis-to-action">Data science, from analysis to action</h2>
 <p>I am a <strong>Data Scientist / ML Engineer</strong> with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.</p>
 <div class="profile-meta">
 <p><span>Data Science</span> <span>Machine Learning</span></p>
@@ -411,15 +431,12 @@ document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\
 // -->
 </script><noscript>aylinglm at pm dot me</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://www.linkedin.com/in/aylingulum">LinkedIn</a></p>
 <hr>
+
+
 </section>
-</div></div>
+</main></div>
 </div>
-
-
-
-
-
-</main> <!-- /main -->
+ <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
@@ -817,8 +834,8 @@ document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><a href="https://github.com/Aylin1">Aylin Gülüm</a></p>
-</div>   
+      &nbsp;
+    </div>   
     <div class="nav-footer-center">
 <p>Built with Quarto</p>
 </div>
