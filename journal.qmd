@@ -1,0 +1,27 @@
+---
+title: "Journal"
+description-meta: "Reading and notes on AI, fairness, climate, environmental monitoring, and computer vision."
+page-layout: full
+toc: false
+---
+
+## Reading shelf {#reading}
+
+<div class="reading-shelf">
+<div>
+<p class="interest-kicker">Papers, news, and ideas</p>
+<h3>Things worth keeping</h3>
+<p>I’ll collect useful research, reporting, datasets, and notes here, with a short explanation of why each one caught my attention.</p>
+</div>
+<div class="reading-list">
+<p class="reading-empty">First links coming soon</p>
+</div>
+</div>
+
+## Notes {#notes}
+
+<p class="section-intro">A small corner for notes on research, projects, and ideas I want to think through in public.</p>
+
+<div class="journal-notes">
+<p class="reading-empty">First note coming soon</p>
+</div>

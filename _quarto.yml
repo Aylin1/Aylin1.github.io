@@ -2,57 +2,49 @@ project:
   type: website
   output-dir: docs
   resources:
-    - reader-mode.js
+    - theme-mode.js
+    - playground.js
 
-description-meta: "Aylin Gülüm - Data Scientist and ML Engineer"
-author-meta: "Aylin Gülüm"
+description-meta: "Aylin's portfolio of work in data analysis, machine learning, NLP, computer vision, and LLM/RAG."
+author-meta: "Aylin"
 
 website:
-  title: "Aylin Gülüm"
-  description: "Portfolio of Aylin Gülüm: data science, machine learning, computer vision, and LLM/RAG systems."
+  title: "Aylin"
+  description: "Portfolio of Aylin, featuring Python- and SQL-based data analysis, machine learning, NLP, computer vision, and practical data projects."
 
-  reader-mode: true
   draft-mode: unlinked
   search:
     location: navbar
-    type: textbox
+    type: overlay
 
   navbar:
-    background: light
-    title: false
-    left:
+    background: dark
+    pinned: true
+    title: "A."
+    right:
       - text: Home
         href: index.qmd
-      - text: About
-        menu:
-          - text: Experience
-            href: index.qmd#professional-experience
-          - text: Education
-            href: index.qmd#education
-      - text: Projects
-        menu:
-          - text: Research Projects
-            href: index.qmd#projects
+      - text: "Selected work"
+        href: index.qmd#projects
+      - text: Background
+        href: index.qmd#experience
       - text: Contact
         href: index.qmd#contact
-    right:
+      - text: "Look at a glance"
+        href: at-a-glance.qmd
       - icon: github
+        aria-label: GitHub profile
         href: https://github.com/Aylin1
         target: _blank
       - icon: linkedin
+        aria-label: LinkedIn profile
         href: https://www.linkedin.com/in/aylingulum/
         target: _blank
 
-  page-footer:
-    center: "Built with Quarto"
-    right:
-      - icon: github
-        href: https://github.com/Aylin1
-
   repo-url: https://github.com/Aylin1/Aylin1.github.io
   site-url: "https://aylin1.github.io/"
-  open-graph: false
-  twitter-card: false
+  open-graph: true
+  twitter-card: true
 
 format:
   html:
@@ -60,7 +52,8 @@ format:
     css: styles.css
     include-in-header:
       text: |
-        <script src="reader-mode.js" defer></script>
+        <script src="theme-mode.js" defer></script>
+        <script src="playground.js" defer></script>
     toc: true
     fig-align: center
     code-copy: true

@@ -1,0 +1,99 @@
+---
+title: "Background"
+description-meta: "Professional experience and education."
+page-layout: full
+toc: false
+---
+
+<section class="career-panel" id="experience-education" aria-labelledby="career-panel-title">
+<div class="career-panel-heading">
+<p class="career-kicker">Background</p>
+<h3 class="career-panel-title" id="career-panel-title">Professional experience and education</h3>
+</div>
+<div class="career-panel-grid">
+<section class="career-column" aria-labelledby="career-experience-title">
+<h4 id="career-experience-title">Professional Experience</h4>
+<div class="career-timeline-scroll">
+<div class="career-timeline">
+<article class="career-entry" id="femnet-experience">
+<p class="career-period">Oct 2025 – Dec 2025</p>
+<div class="career-entry-content">
+<div class="career-entry-heading">
+<h5>Data Analyst</h5>
+</div>
+<p class="career-meta">FEMNET</p>
+<ul class="career-keywords" aria-label="Experience keywords">
+<li>Supply chains</li>
+<li>Public procurement</li>
+<li>Data analysis</li>
+</ul>
+<p class="career-project-link"><span>Related project:</span> <a href="index.html#procurement-analysis">Mapping Textile Supply Chains</a></p>
+</div>
+</article>
+<article class="career-entry" id="mobility-house-experience">
+<p class="career-period">Dec 2023 – Sep 2024</p>
+<div class="career-entry-content">
+<div class="career-entry-heading">
+<h5>Data Scientist – EV Aggregation <span class="career-role-type">Part-time</span></h5>
+</div>
+<p class="career-meta">The Mobility House GmbH</p>
+<p class="career-location">Greater Munich Metropolitan Area</p>
+<ul class="career-keywords" aria-label="Experience keywords">
+<li>Python</li>
+<li>SQL</li>
+<li>Time series</li>
+<li>KPI dashboards</li>
+<li>Customer personas</li>
+</ul>
+<ul class="career-entry-highlights">
+<li>Built Python/SQL time-series pipelines, KPI dashboards, and customer personas from usage data to inform product strategy.</li>
+</ul>
+</div>
+</article>
+<article class="career-entry" id="adhoc-experience">
+<p class="career-period">Jan 2019 – Feb 2022</p>
+<div class="career-entry-content">
+<div class="career-entry-heading">
+<h5>Data Analyst <span class="career-role-type">Full-time</span></h5>
+</div>
+<p class="career-meta">ADHOC Research &amp; Consultancy</p>
+<p class="career-location">Istanbul, Türkiye</p>
+<ul class="career-keywords" aria-label="Experience keywords">
+<li>Survey analysis</li>
+<li>Data validation</li>
+<li>Reporting</li>
+</ul>
+<ul class="career-entry-highlights">
+<li>Validated survey data and delivered analytical reports with recommendations for public- and private-sector clients.</li>
+</ul>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="career-column" aria-labelledby="career-education-title">
+<h4 id="career-education-title">Education</h4>
+<div class="career-timeline-scroll">
+<div class="career-timeline">
+<article class="education-entry">
+<p class="career-period">Oct 2022 – May 2025</p>
+<div class="career-entry-content">
+<h5>M.Sc., Project Management and Data Science</h5>
+<p class="career-meta">Hochschule für Technik und Wirtschaft Berlin</p>
+<p class="career-location">Berlin, Germany</p>
+<p class="education-thesis">Thesis: <a href="index.html#forest-segmentation">Forest segmentation with aerial imagery and LiDAR</a></p>
+</div>
+</article>
+<article class="education-entry">
+<p class="career-period">2012 – 2019</p>
+<div class="career-entry-content">
+<h5>B.Sc., Genetics</h5>
+<p class="career-meta">Boğaziçi Üniversitesi</p>
+<p class="career-location">Istanbul, Türkiye</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+</div>
+</section>

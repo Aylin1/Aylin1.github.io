@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Aylin Gülüm">
-<meta name="description" content="Data Scientist and ML Engineer working across analytics, computer vision, and LLM/RAG systems.">
+<meta name="author" content="Aylin">
+<meta name="description" content="Aylin’s portfolio spans data analysis, machine learning, NLP, computer vision, and practical data projects.">
 
-<title>Aylin Gülüm</title>
+<title>Aylin | Portfolio – Aylin</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -39,17 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8edeb84f29607533210a5d5239abfb07.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-664aee84c8d2f8ed8cdf751f75f057ce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
   "panel-placement": "end",
-  "type": "textbox",
+  "type": "overlay",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -70,10 +70,23 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="reader-mode.js" defer=""></script>
+<script src="theme-mode.js" defer=""></script>
+<script src="playground.js" defer=""></script>
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Aylin | Portfolio – Aylin">
+<meta property="og:description" content="Portfolio of Aylin, featuring Python- and SQL-based data analysis, machine learning, NLP, computer vision, and practical data projects.">
+<meta property="og:image" content="https://aylin1.github.io/files/project-images/railway-project-card.png">
+<meta property="og:site_name" content="Aylin">
+<meta property="og:image:height" content="300">
+<meta property="og:image:width" content="1400">
+<meta name="twitter:title" content="Aylin | Portfolio – Aylin">
+<meta name="twitter:description" content="Portfolio of Aylin, featuring Python- and SQL-based data analysis, machine learning, NLP, computer vision, and practical data projects.">
+<meta name="twitter:image" content="https://aylin1.github.io/files/project-images/railway-project-card.png">
+<meta name="twitter:image-height" content="300">
+<meta name="twitter:image-width" content="1400">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -82,66 +95,50 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">A.</span>
+    </a>
+  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">About</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
-        <li>
-    <a class="dropdown-item" href="./index.html#professional-experience">
- <span class="dropdown-text">Experience</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#projects"> 
+<span class="menu-text">Selected work</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./index.html#education">
- <span class="dropdown-text">Education</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#experience"> 
+<span class="menu-text">Background</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Projects</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
-        <li>
-    <a class="dropdown-item" href="./index.html#projects">
- <span class="dropdown-text">Research Projects</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item">
     <a class="nav-link" href="./index.html#contact"> 
 <span class="menu-text">Contact</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./at-a-glance.html"> 
+<span class="menu-text">Look at a glance</span></a>
+  </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/Aylin1" target="_blank"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/Aylin1" target="_blank"> <i class="bi bi-github" role="img" aria-label="GitHub profile">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/aylingulum/" target="_blank"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/aylingulum/" target="_blank"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn profile">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
-  <div class="quarto-reader-toggle-btn">
-  <i class="bi"></i>
-  </div>
-</a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -152,293 +149,494 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles column-page">
-  <div class="about-entity">
+<main class="content column-page" id="quarto-document-content">
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Aylin Gülüm</h1>
+<h1 class="title">Aylin | Portfolio</h1>
 </div>
+
+
+
 <div class="quarto-title-meta column-page">
+
+    
+  
+    
   </div>
+  
+
+
 </header>
-    <div class="about-links">
-  <a href="mailto:aylinglm@pm.me" class="about-link" rel="" target="_blank">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">E-mail</span>
-  </a>
-  <a href="https://github.com/Aylin1" class="about-link" rel="" target="_blank">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="https://www.linkedin.com/in/aylingulum" class="about-link" rel="" target="_blank">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-</div>
-  </div>
-  <div class="about-contents"><main class="content column-page" id="quarto-document-content">
-<p><script type="text/javascript">
-<!--
-h='&#112;&#x6d;&#46;&#x6d;&#x65;';a='&#64;';n='&#x61;&#x79;&#108;&#x69;&#110;&#x67;&#108;&#x6d;';e=n+a+h;
-document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+'&#x45;&#x2d;&#x6d;&#x61;&#x69;&#108;'+'<\/'+'a'+'>');
-// -->
-</script><noscript>E-mail (aylinglm at pm dot me)</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://www.linkedin.com/in/aylingulum/">LinkedIn</a></p>
-<section id="data-science-from-analysis-to-action" class="level2">
-<h2 data-anchor-id="data-science-from-analysis-to-action">Data science, from analysis to action</h2>
-<p>I am a <strong>Data Scientist / ML Engineer</strong> with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.</p>
-<div class="profile-meta">
-<p><span>Data Science</span> <span>Machine Learning</span></p>
-</div>
-<hr>
-</section>
-<section id="projects" class="level2">
-<h2 data-anchor-id="projects">Projects</h2>
-<div class="project-list">
-<article class="project-card">
-<div class="project-copy project-intro">
-<p class="project-kicker">
-Universal Threat Responder · AI Security
+
+
+<canvas class="network-background" id="network-background" aria-hidden="true">
+</canvas>
+<div class="hero-shell">
+<div class="hero-layout">
+<div class="hero-heading-row">
+<div class="hero-copy">
+<p class="hero-eyebrow">
+</p><p>DATA SCIENCE · RESEARCH · APPLIED ML</p>
+<p></p>
+<h1 class="hero-intro">
+<p>Hi, I’m Aylin</p>
+</h1>
+<p class="hero-role" aria-label="Data Scientist / ML practitioner">
+<span class="hero-role-text" aria-hidden="true">Data Scientist / ML practitioner</span> <span class="hero-cursor" aria-hidden="true">|</span>
 </p>
-<h3>
+</div>
+<div class="hero-jellyfish-widget" data-widget="ascii-jellyfish" aria-hidden="true">
+<figure class="jellyfish-figure figure">
+<canvas id="jellyfish-canvas" class="ascii-jellyfish">
+</canvas>
+</figure>
+</div>
+</div>
+<div id="summary" class="profile-summary">
+<p class="profile-summary-lead">
+with experience in Python- and SQL-based analytics and machine-learning workflows,
+</p>
+<p>
+from data preparation and validation through model evaluation and communication of findings
+</p>
+<p>
+Drawn to ideas that make (information) technology more useful, equitable, and accessible
+</p>
+</div>
+<p class="hero-summary-link">
+<a href="./interests.html#interests">Beyond the work <span aria-hidden="true">↗</span></a>
+</p>
+<nav class="hero-socials" aria-label="Professional profiles">
+<p><a href="https://github.com/Aylin1" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a> <a href="https://www.linkedin.com/in/aylingulum/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a> <a href="mailto:aylinglm@pm.me">Email <span aria-hidden="true">↗</span></a></p>
+</nav>
+</div>
+</div>
+<section class="toolkit-section" id="toolkit" aria-labelledby="toolkit-title">
+<h2 class="section-title anchored" id="toolkit-title">
+Methods, libraries &amp; platforms
+</h2>
+<p class="section-intro">
+Methods and tools used across analysis, modeling, and delivery
+</p>
+<div class="toolkit-grid">
+<article class="toolkit-card">
+<h3 class="anchored">
+Programming languages
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+<p><img src="files/toolkit-icons/python.svg" aria-hidden="true" loading="lazy" decoding="async">Python</p>
+</li>
+<li class="toolkit-item">
+<p>SQL</p>
+</li>
+<li class="toolkit-item">
+<p><img src="files/toolkit-icons/r.svg" aria-hidden="true" loading="lazy" decoding="async">R</p>
+</li>
+</ul>
+<h4 class="toolkit-subheading anchored">
+Spoken languages
+</h4>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+Turkish · Native
+</li>
+<li class="toolkit-item">
+English · Fluent
+</li>
+<li class="toolkit-item">
+German · Basic
+</li>
+</ul>
+</article>
+<article class="toolkit-card">
+<h3 class="anchored">
+Frameworks &amp; libraries
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+<img src="files/toolkit-icons/pandas.svg" aria-hidden="true" loading="lazy" decoding="async">pandas
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/numpy.svg" aria-hidden="true" loading="lazy" decoding="async">NumPy
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/scikitlearn.svg" aria-hidden="true" loading="lazy" decoding="async">scikit-learn
+</li>
+<li class="toolkit-item">
+XGBoost
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/opencv.svg" aria-hidden="true" loading="lazy" decoding="async">OpenCV
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/tensorflow.svg" aria-hidden="true" loading="lazy" decoding="async">TensorFlow
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/pytorch.svg" aria-hidden="true" loading="lazy" decoding="async">PyTorch
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/huggingface.svg" aria-hidden="true" loading="lazy" decoding="async">Hugging Face
+</li>
+<li class="toolkit-item">
+LangGraph
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/ollama.svg" aria-hidden="true" loading="lazy" decoding="async">Ollama
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/streamlit.svg" aria-hidden="true" loading="lazy" decoding="async">Streamlit
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/flask.svg" aria-hidden="true" loading="lazy" decoding="async">Flask
+</li>
+</ul>
+</article>
+<article class="toolkit-card">
+<h3 class="anchored">
+Machine learning &amp; AI
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+Predictive modeling
+</li>
+<li class="toolkit-item">
+Classification &amp; regression
+</li>
+<li class="toolkit-item">
+Clustering &amp; segmentation
+</li>
+<li class="toolkit-item">
+Model calibration
+</li>
+<li class="toolkit-item">
+Conformal prediction
+</li>
+<li class="toolkit-item">
+LLM/RAG systems
+</li>
+<li class="toolkit-item">
+NLP
+</li>
+<li class="toolkit-item">
+Computer vision
+</li>
+</ul>
+</article>
+<article class="toolkit-card">
+<h3 class="anchored">
+Data analysis &amp; visualization
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+Descriptive &amp; inferential statistics
+</li>
+<li class="toolkit-item">
+Experimental design
+</li>
+<li class="toolkit-item">
+KPI tracking
+</li>
+<li class="toolkit-item">
+Time-series analytics
+</li>
+<li class="toolkit-item">
+Tableau
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/grafana.svg" aria-hidden="true" loading="lazy" decoding="async">Grafana
+</li>
+</ul>
+</article>
+<article class="toolkit-card">
+<h3 class="anchored">
+Databases &amp; data engineering
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+<img src="files/toolkit-icons/mysql.svg" aria-hidden="true" loading="lazy" decoding="async">MySQL
+</li>
+<li class="toolkit-item">
+Milvus
+</li>
+<li class="toolkit-item">
+AWS
+</li>
+<li class="toolkit-item">
+ETL
+</li>
+<li class="toolkit-item">
+Automated data pipelines
+</li>
+<li class="toolkit-item">
+Data parsing
+</li>
+<li class="toolkit-item">
+Preprocessing &amp; validation
+</li>
+</ul>
+</article>
+<article class="toolkit-card">
+<h3 class="anchored">
+Software practices
+</h3>
+<ul class="toolkit-items">
+<li class="toolkit-item">
+Unit testing
+</li>
+<li class="toolkit-item">
+Audit logging
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/github.svg" aria-hidden="true" loading="lazy" decoding="async">Git/GitHub Copilot
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/docker.svg" aria-hidden="true" loading="lazy" decoding="async">Docker
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/jira.svg" aria-hidden="true" loading="lazy" decoding="async">Jira
+</li>
+<li class="toolkit-item">
+<img src="files/toolkit-icons/confluence.svg" aria-hidden="true" loading="lazy" decoding="async">Confluence
+</li>
+</ul>
+</article>
+</div>
+</section>
+<h2 class="section-title anchored" id="projects">
+Selected work
+</h2>
+<p class="section-intro">
+Applied projects grouped by problem area
+</p>
+<div class="project-index">
+<section class="project-category" aria-labelledby="project-category-ml">
+<h3 class="project-category-title anchored" id="project-category-ml">
+<p>LLM, RAG &amp; NLP</p>
+</h3>
+<div class="project-card-grid">
+<article class="selected-project-card" id="ai-email-threat-triage">
+<p><a class="selected-project-image selected-project-image--contain" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer" aria-label="Open the AI Email Threat Triage repository"> <img src="files/project-images/threat-triage-preview.png" alt="AI email threat triage workflow preview" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
 AI Email Threat Triage
-</h3>
+</h4>
 <p>
-A Python decision-support system that analyzes suspicious emails and documents using machine learning, retrieval, and local LLM reasoning.
+Combined XGBoost, conformal uncertainty, retrieval, and local LLM reasoning, with OCR and human review for uncertain cases. On 3,960 emails, it auto-handled 76% at 97% accuracy.
 </p>
-</div>
-<figure class="project-figure figure">
-<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer"><img src="files/project-images/threat-responder-workflow.svg" alt="Universal Threat Responder workflow: email and document input goes through OCR, XGBoost, RAG, local LLM reasoning, and confidence-aware routing to automatic handling or human review" class="figure-img"></a>
-<figcaption>
-System overview: document intake, threat analysis, and confidence-aware routing.
-</figcaption>
-</figure>
-<div class="project-copy project-details">
-<ul>
-<li>
-Combined XGBoost classification, conformal uncertainty, RAG, and local LLM reasoning in one workflow.
-</li>
-<li>
-Designed human review routing to quarantine uncertain predictions and ML/LLM conflicts.
-</li>
-<li>
-On 3,960 evaluated emails, auto-handled 76% at 97% accuracy and reduced threat misses from 4.6% to 0.6% versus an ML-only baseline.
-</li>
-<li>
-Added OCR for PDFs and scans, a Streamlit dashboard, Docker services, automated tests, and evaluation/monitoring for classification, calibration, and routing.
-</li>
-</ul>
-<p><a class="project-link" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/universal-threat-responder" target="_blank" rel="noopener noreferrer">Open repository</a></p>
 </div>
 </article>
-<article class="project-card">
-<div class="project-copy project-intro">
-<p class="project-kicker">
-RailSem19 · Computer Vision
-</p>
-<h3>
-Railway Vegetation Segmentation
-</h3>
-<p>
-Can trackside vegetation be mapped from railway images? This RailSem19 study compares pretrained HRNet segmentation with text-prompted LangSAM for infrastructure monitoring.
-</p>
-</div>
-<figure class="project-figure railway-figure figure">
-<div class="railway-showcase">
-<div class="railway-showcase-header">
-<div>
-<p class="railway-showcase-kicker">
-RailSem19 · LangSAM
-</p>
-<p class="railway-showcase-title">
-Vegetation mask comparison · sample 5
-</p>
-</div>
-<div class="railway-metrics">
-<div class="railway-metric">
-<strong>0.9224</strong><span>Sample IoU</span>
-</div>
-<div class="railway-metric">
-<strong>0.62</strong><span>Project average IoU</span>
-</div>
-</div>
-</div>
-<div class="railway-visuals">
-<div class="railway-panel">
-<img src="files/project-images/railway-sample5-original.png" alt="Original RailSem19 railway scene from sample 5" class="figure-img">
-<p>
-Input scene
-</p>
-</div>
-<div class="railway-panel">
-<img src="files/project-images/railway-sample5-groundtruth-overlay.png" alt="Human-annotated vegetation mask highlighted in green over the original railway scene" class="figure-img">
-<p>
-Ground truth · green overlay
-</p>
-</div>
-<div class="railway-panel">
-<img src="files/project-images/railway-sample5-langsam-overlay.png" alt="LangSAM-predicted vegetation mask highlighted in cyan over the original railway scene" class="figure-img">
-<p>
-LangSAM prediction · cyan overlay
-</p>
-</div>
-</div>
-</div>
-<figcaption>
-Best-scoring validation example. Ground truth and prediction are overlaid on the same scene; project-average IoU is 0.62, and results vary across scenes.
-</figcaption>
-</figure>
-<div class="project-copy project-details">
-<ul>
-<li>
-Compared predicted vegetation masks with human-annotated ground truth using intersection over union (IoU).
-</li>
-<li>
-LangSAM achieved 0.62 average IoU, with large variation across scenes; the selected examples show both strong and failed predictions.
-</li>
-<li>
-Designed a conceptual monitoring pipeline combining image results, GPS context, and severity-based alerts; this is a proposed workflow, not a deployed system.
-</li>
-</ul>
-<p><a class="project-link" href="https://github.com/Aylin1/Railsem19" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
-</div>
-</article>
-<article class="project-card">
-<div class="project-copy project-intro">
-<p class="project-kicker">
-Tweet NLP · Hate Speech / Offensive Language / Neither
-</p>
-<h3>
+<article class="selected-project-card" id="tweet-hate-speech-classification">
+<p><a class="selected-project-image selected-project-image--contain" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer" aria-label="Open the Tweet Hate-Speech Classification repository"> <img src="files/project-images/tweet-model-comparison.svg" alt="Macro-F1 comparison of tweet classification models" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
 Tweet Hate-Speech Classification
-</h3>
+</h4>
 <p>
-An NLP study comparing models that classify tweets as Hate speech, Offensive language, or Neither, with a local Flask demo for exploring model scores.
+Compared five models for three-class tweet classification, selected using validation macro-F1, and evaluated on held-out data. Built a Flask interface for local exploration.
 </p>
-</div>
-<figure class="project-figure figure">
-<a class="project-visual project-visual-natural" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer"><img src="files/project-images/tweet-model-comparison.svg" alt="Validation and held-out test macro-F1 scores for five tweet classification models; DistilBERT leads validation at 79.5% and is selected for the optional demo mode" class="figure-img"></a>
-<figcaption>
-Model comparison across a shared stratified split. DistilBERT led validation macro-F1 (79.5%) and is available in the optional best-model demo mode.
-</figcaption>
-</figure>
-<div class="project-copy project-details">
-<ul>
-<li>
-Evaluated 24,783 labeled tweets on a shared stratified train/validation/test split (seed 42), comparing two Naive Bayes models, balanced logistic regression, DistilBERT, and RoBERTa.
-</li>
-<li>
-DistilBERT led validation macro-F1 at 79.5% and is selected in the optional best-model demo mode; the default demo uses balanced logistic regression.
-</li>
-<li>
-On the held-out test set, DistilBERT achieved 91.4% accuracy and 78.1% macro-F1. RoBERTa scored 91.5% accuracy and 77.5% macro-F1; balanced logistic regression scored 89.1% and 74.8%.
-</li>
-<li>
-The demo shows the active model and relative scores for each class. It is an educational project, not a moderation or decision-making system.
-</li>
-</ul>
-<p><a class="project-link" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/hatespeech_detection" target="_blank" rel="noopener noreferrer">Open repository</a></p>
 </div>
 </article>
 </div>
-<hr>
 </section>
-<section id="professional-experience" class="level2">
-<h2 data-anchor-id="professional-experience">Professional Experience</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Role</th>
-<th style="text-align: left;">Organization</th>
-<th style="text-align: left;">Period</th>
-<th style="text-align: left;">Key Contributions</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Data Scientist (Part-time)</td>
-<td style="text-align: left;"><strong>The Mobility House GmbH</strong> (Munich)</td>
-<td style="text-align: left;">Dec 2023 – Sep 2024</td>
-<td style="text-align: left;">Developed customer-segmentation personas; built Python/SQL time-series pipelines; maintained KPI dashboards and communicated findings to stakeholders</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Data Analyst (Full-time)</td>
-<td style="text-align: left;"><strong>ADHOC Research &amp; Consultancy</strong> (Istanbul)</td>
-<td style="text-align: left;">Jan 2019 – Feb 2022</td>
-<td style="text-align: left;">Delivered analytical reports for public and private sector clients, validated survey data, and translated findings into recommendations</td>
-</tr>
-</tbody>
-</table>
-<hr>
+<section class="project-category" aria-labelledby="project-category-vision">
+<h3 class="project-category-title anchored" id="project-category-vision">
+<p>Computer vision</p>
+</h3>
+<div class="project-card-grid">
+<article class="selected-project-card" id="railway-vegetation-segmentation">
+<p><a class="selected-project-image" href="https://github.com/Aylin1/Railsem19" target="_blank" rel="noopener noreferrer" aria-label="Open the Railway Vegetation Segmentation repository"> <img src="files/project-images/railway-project-card.png" alt="Railway scene used for vegetation segmentation" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
+Railway Vegetation Segmentation
+</h4>
+<p>
+Evaluated text-prompted LangSAM vegetation masks on RailSem19 against ground truth. Average IoU was 0.62, with substantial variation between scenes.
+</p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/Railsem19" target="_blank" rel="noopener noreferrer">Open repository</a></p>
+</div>
+</article>
+<article class="selected-project-card" id="forest-segmentation">
+<p><a class="selected-project-image" href="https://github.com/Aylin1/Masters_Docs" target="_blank" rel="noopener noreferrer" aria-label="Open the Forest Segmentation thesis repository"> <img src="files/project-images/forest-segmentation-preview.png" alt="Aerial imagery and LiDAR inputs for forest segmentation" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
+Forest Segmentation with Aerial Imagery and LiDAR
+</h4>
+<p>
+Combined RGBI aerial imagery and LiDAR-derived canopy height to test segmentation architectures and augmentation strategies. FusionNet reached 77.1% IoU.
+</p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/Masters_Docs" target="_blank" rel="noopener noreferrer">Open repository</a></p>
+</div>
+</article>
+</div>
 </section>
-<section id="technical-toolkit" class="level2">
-<h2 data-anchor-id="technical-toolkit">Technical Toolkit</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Domain</th>
-<th style="text-align: left;">Tools &amp; Technologies</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Programming</strong></td>
-<td style="text-align: left;">Python, SQL, R</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Analytics &amp; Statistics</strong></td>
-<td style="text-align: left;">Descriptive and inferential statistics, experimental design, uncertainty quantification, KPI tracking, time-series analytics</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>ML &amp; AI</strong></td>
-<td style="text-align: left;">Predictive modeling, classification, regression, clustering and segmentation, model calibration, NLP, conformal prediction, LLM/RAG systems</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Data Engineering</strong></td>
-<td style="text-align: left;">ETL, automated pipelines, data parsing and validation, preprocessing, audit logging, unit testing</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Frameworks &amp; Tools</strong></td>
-<td style="text-align: left;">pandas, NumPy, scikit-learn, XGBoost, OpenCV, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, MySQL, Tableau, Grafana, Streamlit, Flask, Docker, Milvus, Git/GitHub</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Spoken Languages</strong></td>
-<td style="text-align: left;">English (Fluent), German (Basic), Turkish (Native)</td>
-</tr>
-</tbody>
-</table>
-<hr>
+<section class="project-category" aria-labelledby="project-category-analytics">
+<h3 class="project-category-title anchored" id="project-category-analytics">
+<p>Data analytics &amp; predictive modeling</p>
+</h3>
+<div class="project-card-grid">
+<article class="selected-project-card" id="secom-fault-detection">
+<p><a class="selected-project-image selected-project-image--contain" href="https://github.com/Aylin1/SECOM_Project" target="_blank" rel="noopener noreferrer" aria-label="Open the Semiconductor Equipment Fault Detection repository"> <img src="files/project-images/secom-class-balance-preview.png" alt="Pass and fail class balance in the semiconductor sensor dataset" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
+Semiconductor Equipment Fault Detection
+</h4>
+<p>
+Prepared high-dimensional sensor data, handled missingness and class imbalance, then compared tuned fault-classification models with attention to rare failures.
+</p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/SECOM_Project" target="_blank" rel="noopener noreferrer">Open repository</a></p>
+</div>
+</article>
+<article class="selected-project-card" id="procurement-analysis">
+<p><a class="selected-project-image" href="https://github.com/Aylin1/ted-trade-pipeline" target="_blank" rel="noopener noreferrer" aria-label="Open the Mapping Textile Supply Chains repository"> <img src="files/project-images/textile-supply-chain-preview.png" alt="Map of textile trade flows from Germany to supplier countries" loading="lazy" decoding="async"> </a></p>
+<div class="selected-project-copy">
+<h4 class="anchored">
+Mapping Textile Supply Chains
+</h4>
+<p>
+Joined European tender awards with customs shipment data, matched organizations, applied a 180-day time window, and mapped supplier destinations to study public-sector textile sourcing.
+</p>
+<p><a class="selected-project-link" href="https://github.com/Aylin1/ted-trade-pipeline" target="_blank" rel="noopener noreferrer">Open repository</a></p>
+</div>
+</article>
+</div>
 </section>
-<section id="education" class="level2">
-<h2 data-anchor-id="education">Education</h2>
-<p><strong>M.Sc., Project Management and Data Science</strong> | <em>HTW Berlin, Germany</em> | Oct 2022 – May 2025<br> <em>Thesis: Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data</em><br> <strong>B.Sc., Molecular Biology and Genetics</strong> | <em>Boğaziçi University, Istanbul, Turkey</em> | Sep 2011 – Jan 2019</p>
+</div>
+<section id="experience" class="level2">
+<h2 class="anchored" data-anchor-id="experience">Background</h2>
+<p class="section-intro">
+Selected roles and education, with the work and research behind them
+</p>
+<div class="background-grid">
+<section class="background-panel background-panel--experience" aria-labelledby="background-experience-title">
+<h3 id="background-experience-title" class="anchored">
+<p>Professional Experience</p>
+</h3>
+<div class="home-timeline home-timeline--experience" aria-label="Professional experience">
+<article class="home-timeline-entry" id="home-femnet">
+<p class="home-timeline-period">
+</p><p>Oct 2025 – Dec 2025</p>
+<p></p>
+<h4 class="anchored">
+Data Analyst (Contract)
+</h4>
+<p class="background-entry-org">
+</p><p>FEMNET e.V. · Bonn, Germany</p>
+<p></p>
+<p class="background-entry-summary">
+</p><p>Contributed to a study of public textile procurement by combining tender and customs-shipment records into a unified Python dataset. Checked shipment timing against contract dates, mapped factories to cities, and contributed analysis to a report on limited supply-chain visibility.</p>
+<p></p>
+</article>
+<article class="home-timeline-entry" id="home-mobility-house">
+<p class="home-timeline-period">
+</p><p>Dec 2023 – Sep 2024</p>
+<p></p>
+<h4 class="anchored">
+Data Scientist (Part-time)
+</h4>
+<p class="background-entry-org">
+</p><p>The Mobility House GmbH · Munich, Germany</p>
+<p></p>
+<p class="background-entry-summary">
+</p><p>Built automated Python and SQL workflows to retrieve, validate, and prepare large time-series datasets. Aggregated features and applied clustering to derive EV customer personas for product strategy, translated findings for product and operations teams, and created KPI dashboards.</p>
+<p></p>
+</article>
+<article class="home-timeline-entry" id="home-adhoc">
+<p class="home-timeline-period">
+</p><p>Jan 2019 – Feb 2021</p>
+<p></p>
+<h4 class="anchored">
+Data Analyst (Full-time)
+</h4>
+<p class="background-entry-org">
+</p><p>ADHOC Research &amp; Consultancy · Istanbul, Türkiye</p>
+<p></p>
+<p class="background-entry-summary">
+</p><p>Produced ad-hoc analyses for public- and private-sector clients, including international organizations. Worked with research and client teams to define survey frameworks and recommendations, added systematic data-quality checks across concurrent studies, and turned raw survey data into clear visualizations for decision-makers.</p>
+<p></p>
+</article>
+</div>
+</section>
+<section class="background-panel background-panel--education" aria-labelledby="education">
+<h3 id="education" class="anchored">
+<p>Education</p>
+</h3>
+<div class="home-timeline" aria-label="Education">
+<article class="home-timeline-entry">
+<p class="home-timeline-period">
+</p><p>Oct 2022 – May 2025</p>
+<p></p>
+<h4 class="anchored">
+M.Sc., Project Management and Data Science
+</h4>
+<p class="background-entry-org">
+</p><p>HTW Berlin, Berlin, Germany</p>
+<p></p>
+<p class="background-entry-summary">
+</p><p>The thesis examined how data augmentation affects forest segmentation using aerial imagery and LiDAR. <a href="#forest-segmentation">View the thesis project</a>.</p>
+<p></p>
+</article>
+<article class="home-timeline-entry">
+<p class="home-timeline-period">
+</p><p>Sep 2011 – Jan 2019</p>
+<p></p>
+<h4 class="anchored">
+B.Sc., Molecular Biology and Genetics
+</h4>
+<p class="background-entry-org">
+</p><p>Boğaziçi University · Istanbul, Türkiye</p>
+<p></p>
+</article>
+</div>
+</section>
+</div>
 <hr>
 </section>
 <section id="contact" class="level2">
-<h2 data-anchor-id="contact">Contact</h2>
-<p>Email: <script type="text/javascript">
-<!--
-h='&#112;&#x6d;&#46;&#x6d;&#x65;';a='&#64;';n='&#x61;&#x79;&#108;&#x69;&#110;&#x67;&#108;&#x6d;';e=n+a+h;
-document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\/'+'a'+'>');
-// -->
-</script><noscript>aylinglm at pm dot me</noscript> · <a href="https://github.com/Aylin1">GitHub</a> · <a href="https://www.linkedin.com/in/aylingulum">LinkedIn</a></p>
-<hr>
+<h2 class="anchored" data-anchor-id="contact">Get in touch</h2>
+<div class="contact-panel">
+<div class="contact-copy">
+<p class="contact-eyebrow">
+LET’S CONNECT
+</p>
+<h3 class="anchored">
+Have a project or a question?
+</h3>
+<p>
+Interested in discussing data, analytics, or applied AI? Get in touch by email or connect with me online.
+</p>
+<p><a class="button-primary" href="mailto:aylinglm@pm.me">aylinglm@pm.me <span aria-hidden="true">↗</span></a></p>
+</div>
+<div class="contact-links">
+<a href="https://www.linkedin.com/in/aylingulum/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect professionally</strong></a>
+<a href="https://github.com/Aylin1" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>Explore my projects</strong></a>
+</div>
+</div>
+<div class="portfolio-footer">
+<nav class="portfolio-footer-nav" aria-label="Footer navigation">
+<span>Explore</span> <a href="#projects">Selected work</a> <a href="#experience">Background</a> <a href="./at-a-glance.html">Look at a glance</a> <a href="./interests.html#interests">Beyond the work</a>
+</nav>
+<p class="portfolio-footer-credit">
+Made with <a href="https://quarto.org/">Quarto</a>
+</p>
+</div>
 
 
 </section>
-</main></div>
-</div>
- <!-- /main -->
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -831,26 +1029,6 @@ document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail">'+e+'<\
   });
   </script>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-      &nbsp;
-    </div>   
-    <div class="nav-footer-center">
-<p>Built with Quarto</p>
-</div>
-    <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/Aylin1">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-</ul>
-    </div>
-  </div>
-</footer>
 
 
 

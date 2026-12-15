@@ -1,65 +1,93 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "play.html",
+    "href": "play.html",
+    "title": "Playground",
     "section": "",
-    "text": "AI Email Threat Triage\n\n\nAI for Cybersecurity Decision Support\n\n\nXGBoost, conformal uncertainty, RAG, local LLM reasoning, human-in-the-loop review, OCR, and a Streamlit dashboard. 76% auto-handled at 97% accuracy across 3,960 emails.\n\n\n\n\n\n\n\n\n\n\n\n\nRailway Vegetation Segmentation\n\n\nRailSem19\n\n\nLangSAM vegetation masks evaluated against RailSem19 ground truth: 0.62 average IoU, with scene-level scores from 0.0002 to 0.9224. Includes a conceptual GPS-aware…\n\n\n\n\n\n\n\n\n\n\n\n\nTweet Hate-Speech Classification\n\n\nHate speech, offensive language, or neither\n\n\nFive models compared on the same stratified tweet split. DistilBERT led validation macro-F1 (79.5%); the local Flask demo defaults to balanced logistic regression and can…\n\n\n\n\n\nNo matching items"
+    "text": "Small things to try, tweak, and be curious about. More experiments can live here over time.\n\n\n\n\n\n01 / Visual math\n\n\n\nMove the sliders and watch the line change. The points stay put; your job is to find a line that comes close.\n\n\n\n\n\nInteractive line and data points\n\nA scatterplot with ten fixed points and a line controlled by the slope and intercept sliders below.                    02 46 810 05 1015 2025 xy                \n\n\n\n\nSlope\n\n1.4\n\n \n\n\nIntercept\n\n4.0\n\n \n\n\nRoot mean squared error:\n\n0.00\n\n\n\nReset line\n\n\n\n\n\n\n02 / Tiny world\n\n\n\nHelp this tiny explorer wander around. Focus the world and use the arrow keys or WASD, or tap a direction.\n\n\n\n\n            \n\n\n\n\n↑\n\n\n←\n\n\n↓\n\n\n→\n\n\n\nYour explorer is ready. Where to?"
+  },
+  {
+    "objectID": "play.html#a-little-playground",
+    "href": "play.html#a-little-playground",
+    "title": "Playground",
+    "section": "",
+    "text": "Small things to try, tweak, and be curious about. More experiments can live here over time.\n\n\n\n\n\n01 / Visual math\n\n\n\nMove the sliders and watch the line change. The points stay put; your job is to find a line that comes close.\n\n\n\n\n\nInteractive line and data points\n\nA scatterplot with ten fixed points and a line controlled by the slope and intercept sliders below.                    02 46 810 05 1015 2025 xy                \n\n\n\n\nSlope\n\n1.4\n\n \n\n\nIntercept\n\n4.0\n\n \n\n\nRoot mean squared error:\n\n0.00\n\n\n\nReset line\n\n\n\n\n\n\n02 / Tiny world\n\n\n\nHelp this tiny explorer wander around. Focus the world and use the arrow keys or WASD, or tap a direction.\n\n\n\n\n            \n\n\n\n\n↑\n\n\n←\n\n\n↓\n\n\n→\n\n\n\nYour explorer is ready. Where to?"
+  },
+  {
+    "objectID": "interests.html",
+    "href": "interests.html",
+    "title": "Interests",
+    "section": "",
+    "text": "A few subjects I keep coming back to, from how technology affects people to how we understand the changing world around us.\n\n\n\n\nPeople and technology\n\n\n\nI’m interested in fairness, equality, feminist AI, and how the choices behind a system affect the people it serves.\n\n\n\n\nClimate and nature\n\n\n\nI’m curious about using data and imagery to understand climate change, monitor landscapes, and spot environmental change.\n\n\n\n\nMachines that can see\n\n\n\nSemantic segmentation and object detection are exciting to me because they help machines make sense of the places they move through."
+  },
+  {
+    "objectID": "interests.html#interests",
+    "href": "interests.html#interests",
+    "title": "Interests",
+    "section": "",
+    "text": "A few subjects I keep coming back to, from how technology affects people to how we understand the changing world around us.\n\n\n\n\nPeople and technology\n\n\n\nI’m interested in fairness, equality, feminist AI, and how the choices behind a system affect the people it serves.\n\n\n\n\nClimate and nature\n\n\n\nI’m curious about using data and imagery to understand climate change, monitor landscapes, and spot environmental change.\n\n\n\n\nMachines that can see\n\n\n\nSemantic segmentation and object detection are exciting to me because they help machines make sense of the places they move through."
   },
   {
     "objectID": "contact.html",
     "href": "contact.html",
     "title": "Contact",
     "section": "",
-    "text": "Aylin Gülüm\nE-mail: aylinglm at pm dot me"
+    "text": "Aylin\nE-mail: aylinglm at pm dot me"
+  },
+  {
+    "objectID": "at-a-glance.html",
+    "href": "at-a-glance.html",
+    "title": "Look at a glance",
+    "section": "",
+    "text": "Methods & tools\n\n\nApplied methods\n\n\nMethods and tools mapped to the projects and roles where they were applied.\n\n\n\n\nPractice areas, project evidence, methods, and tools\n\n\n\n\nPractice area\n\n\nProject or role\n\n\nMethods\n\n\nTools\n\n\n\n\n\n\n01Data analytics & predictive ML\n\n\nThe Mobility HouseExperience · EV aggregation\n\n\n\nTime-series analysis · KPI reporting\n\n\n\n\n\nPython\n\n\nSQL\n\n\nTableau\n\n\nGrafana\n\n\n\n\n\n\nTextile supply chainsProject · public tenders and shipment records\n\n\n\nOrganization-name matching · 180-day temporal filter · Geospatial mapping\n\n\n\n\n\nPython\n\n\n\n\n\n\nEquipment fault detectionProject · semiconductor sensor data\n\n\n\nMissing-value handling · Feature selection · PCA · Imbalanced classification\n\n\n\n\n\nscikit-learn\n\n\nXGBoost\n\n\nRandom Forest\n\n\n\n\n\n\n\n\n02Language AI & NLP\n\n\nEmail threat triageProject · 3,960 emails evaluated\n\n\n\nClassification · Conformal uncertainty · RAG · OCR · Local LLM inference · Human-review routing\n\n\n\n\n\nPython\n\n\nXGBoost\n\n\nStreamlit\n\n\nDocker\n\n\n\n\n\n\nHate-speech classificationProject · three-class text data\n\n\n\nText classification · Macro-F1 model selection · Held-out evaluation\n\n\n\n\n\nDistilBERT\n\n\nRoBERTa\n\n\nHugging Face\n\n\nFlask\n\n\n\n\n\n\n\n\n03Computer vision\n\n\nRailway vegetation segmentationProject · RailSem19\n\n\n\nText-prompted segmentation · Mask evaluation (IoU)\n\n\n\n\n\nLangSAM\n\n\nHRNet\n\n\n\n\n\n\nForest segmentationThesis · RGBI imagery and LiDAR\n\n\n\nRGBI + LiDAR feature fusion · Segmentation comparison · Augmentation · IoU evaluation\n\n\n\n\n\nU-Net\n\n\nTensorFlow\n\n\nPyTorch\n\n\nOpenCV\n\n\n\n\n\n\n\nAdditional tools R · pandas · NumPy · MySQL · LangGraph · Ollama · Milvus · AWS · Git / GitHub\n\n\n\nLanguages Turkish · Native  ·  English · Fluent  ·  German · Basic\n\n\n\nSelected work ↗ Background ↗"
+  },
+  {
+    "objectID": "career.html",
+    "href": "career.html",
+    "title": "Background",
+    "section": "",
+    "text": "Background\n\n\nProfessional experience and education\n\n\n\n\n\nProfessional Experience\n\n\n\n\n\nOct 2025 – Dec 2025\n\n\n\n\nData Analyst\n\n\n\nFEMNET\n\n\n\nSupply chains\n\n\nPublic procurement\n\n\nData analysis\n\n\n\nRelated project: Mapping Textile Supply Chains\n\n\n\n\n\nDec 2023 – Sep 2024\n\n\n\n\nData Scientist – EV Aggregation Part-time\n\n\n\nThe Mobility House GmbH\n\n\nGreater Munich Metropolitan Area\n\n\n\nPython\n\n\nSQL\n\n\nTime series\n\n\nKPI dashboards\n\n\nCustomer personas\n\n\n\n\nBuilt Python/SQL time-series pipelines, KPI dashboards, and customer personas from usage data to inform product strategy.\n\n\n\n\n\n\nJan 2019 – Feb 2022\n\n\n\n\nData Analyst Full-time\n\n\n\nADHOC Research & Consultancy\n\n\nIstanbul, Türkiye\n\n\n\nSurvey analysis\n\n\nData validation\n\n\nReporting\n\n\n\n\nValidated survey data and delivered analytical reports with recommendations for public- and private-sector clients.\n\n\n\n\n\n\n\n\n\nEducation\n\n\n\n\n\nOct 2022 – May 2025\n\n\n\nM.Sc., Project Management and Data Science\n\n\nHochschule für Technik und Wirtschaft Berlin\n\n\nBerlin, Germany\n\n\nThesis: Forest segmentation with aerial imagery and LiDAR\n\n\n\n\n\n2012 – 2019\n\n\n\nB.Sc., Genetics\n\n\nBoğaziçi Üniversitesi\n\n\nIstanbul, Türkiye"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Aylin Gülüm",
+    "title": "Aylin | Portfolio",
     "section": "",
-    "text": "E-mail (aylinglm at pm dot me) · GitHub · LinkedIn"
+    "text": "Applied projects grouped by problem area"
   },
   {
-    "objectID": "index.html#data-science-from-analysis-to-action",
-    "href": "index.html#data-science-from-analysis-to-action",
-    "title": "Aylin Gülüm",
-    "section": "Data science, from analysis to action",
-    "text": "Data science, from analysis to action\nI am a Data Scientist / ML Engineer with experience in Python- and SQL-based analytics and machine-learning workflows, from data preparation and validation through model evaluation and communication of findings. I have hands-on experience in customer segmentation, fault detection, image segmentation, and LLM/RAG-based systems. I work collaboratively with business, research, and client teams to turn questions into clear analyses and interpretable results that support evidence-based decisions.\n\nData Science Machine Learning"
-  },
-  {
-    "objectID": "index.html#projects",
-    "href": "index.html#projects",
-    "title": "Aylin Gülüm",
-    "section": "Projects",
-    "text": "Projects\n\n\n\n\nUniversal Threat Responder · AI Security\n\n\nAI Email Threat Triage\n\n\nA Python decision-support system that analyzes suspicious emails and documents using machine learning, retrieval, and local LLM reasoning.\n\n\n\n\n\nSystem overview: document intake, threat analysis, and confidence-aware routing.\n\n\n\n\n\nCombined XGBoost classification, conformal uncertainty, RAG, and local LLM reasoning in one workflow.\n\n\nDesigned human review routing to quarantine uncertain predictions and ML/LLM conflicts.\n\n\nOn 3,960 evaluated emails, auto-handled 76% at 97% accuracy and reduced threat misses from 4.6% to 0.6% versus an ML-only baseline.\n\n\nAdded OCR for PDFs and scans, a Streamlit dashboard, Docker services, automated tests, and evaluation/monitoring for classification, calibration, and routing.\n\n\nExplore the repository ↗\n\n\n\n\n\nRailSem19 · Computer Vision\n\n\nRailway Vegetation Segmentation\n\n\nCan trackside vegetation be mapped from railway images? This RailSem19 study compares pretrained HRNet segmentation with text-prompted LangSAM for infrastructure monitoring.\n\n\n\n\n\n\n\nRailSem19 · LangSAM\n\n\nVegetation mask comparison · sample 5\n\n\n\n\n0.9224Sample IoU\n\n\n0.62Project average IoU\n\n\n\n\n\n\n\nInput scene\n\n\n\n\n\nGround truth · green overlay\n\n\n\n\n\nLangSAM prediction · cyan overlay\n\n\n\n\n\nBest-scoring validation example. Ground truth and prediction are overlaid on the same scene; project-average IoU is 0.62, and results vary across scenes.\n\n\n\n\n\nCompared predicted vegetation masks with human-annotated ground truth using intersection over union (IoU).\n\n\nLangSAM achieved 0.62 average IoU, with large variation across scenes; the selected examples show both strong and failed predictions.\n\n\nDesigned a conceptual monitoring pipeline combining image results, GPS context, and severity-based alerts; this is a proposed workflow, not a deployed system.\n\n\nExplore the repository ↗\n\n\n\n\n\nTweet NLP · Hate Speech / Offensive Language / Neither\n\n\nTweet Hate-Speech Classification\n\n\nAn NLP study comparing models that classify tweets as Hate speech, Offensive language, or Neither, with a local Flask demo for exploring model scores.\n\n\n\n\n\nModel comparison across a shared stratified split. DistilBERT led validation macro-F1 (79.5%) and is available in the optional best-model demo mode.\n\n\n\n\n\nEvaluated 24,783 labeled tweets on a shared stratified train/validation/test split (seed 42), comparing two Naive Bayes models, balanced logistic regression, DistilBERT, and RoBERTa.\n\n\nDistilBERT led validation macro-F1 at 79.5% and is selected in the optional best-model demo mode; the default demo uses balanced logistic regression.\n\n\nOn the held-out test set, DistilBERT achieved 91.4% accuracy and 78.1% macro-F1. RoBERTa scored 91.5% accuracy and 77.5% macro-F1; balanced logistic regression scored 89.1% and 74.8%.\n\n\nThe demo shows the active model and relative scores for each class. It is an educational project, not a moderation or decision-making system.\n\n\nExplore the repository ↗"
-  },
-  {
-    "objectID": "index.html#professional-experience",
-    "href": "index.html#professional-experience",
-    "title": "Aylin Gülüm",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\n\n\n\n\n\n\n\n\nRole\nOrganization\nPeriod\nKey Contributions\n\n\n\n\nData Scientist (Part-time)\nThe Mobility House GmbH (Munich)\nDec 2023 – Sep 2024\nDeveloped customer-segmentation personas; built Python/SQL time-series pipelines; maintained KPI dashboards and communicated findings to stakeholders\n\n\nData Analyst (Full-time)\nADHOC Research & Consultancy (Istanbul)\nJan 2019 – Feb 2022\nDelivered analytical reports for public and private sector clients, validated survey data, and translated findings into recommendations"
-  },
-  {
-    "objectID": "index.html#technical-toolkit",
-    "href": "index.html#technical-toolkit",
-    "title": "Aylin Gülüm",
-    "section": "Technical Toolkit",
-    "text": "Technical Toolkit\n\n\n\n\n\n\n\nDomain\nTools & Technologies\n\n\n\n\nProgramming\nPython, SQL, R\n\n\nAnalytics & Statistics\nDescriptive and inferential statistics, experimental design, uncertainty quantification, KPI tracking, time-series analytics\n\n\nML & AI\nPredictive modeling, classification, regression, clustering and segmentation, model calibration, NLP, conformal prediction, LLM/RAG systems\n\n\nData Engineering\nETL, automated pipelines, data parsing and validation, preprocessing, audit logging, unit testing\n\n\nFrameworks & Tools\npandas, NumPy, scikit-learn, XGBoost, OpenCV, TensorFlow, PyTorch, Hugging Face, LangGraph, Ollama, AWS, MySQL, Tableau, Grafana, Streamlit, Flask, Docker, Milvus, Git/GitHub\n\n\nSpoken Languages\nEnglish (Fluent), German (Basic), Turkish (Native)"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Aylin Gülüm",
-    "section": "Education",
-    "text": "Education\nM.Sc., Project Management and Data Science | HTW Berlin, Germany | Oct 2022 – May 2025 Thesis: Evaluating the Impact of Data Augmentation on Forest Segmentation Using Aerial Imagery and LiDAR Data B.Sc., Molecular Biology and Genetics | Boğaziçi University, Istanbul, Turkey | Sep 2011 – Jan 2019"
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Aylin | Portfolio",
+    "section": "Background",
+    "text": "Background\n\nSelected roles and education, with the work and research behind them\n\n\n\n\nProfessional Experience\n\n\n\n\nOct 2025 – Dec 2025\n\n\nData Analyst (Contract)\n\n\nFEMNET e.V. · Bonn, Germany\n\n\nContributed to a study of public textile procurement by combining tender and customs-shipment records into a unified Python dataset. Checked shipment timing against contract dates, mapped factories to cities, and contributed analysis to a report on limited supply-chain visibility.\n\n\n\n\nDec 2023 – Sep 2024\n\n\nData Scientist (Part-time)\n\n\nThe Mobility House GmbH · Munich, Germany\n\n\nBuilt automated Python and SQL workflows to retrieve, validate, and prepare large time-series datasets. Aggregated features and applied clustering to derive EV customer personas for product strategy, translated findings for product and operations teams, and created KPI dashboards.\n\n\n\n\nJan 2019 – Feb 2021\n\n\nData Analyst (Full-time)\n\n\nADHOC Research & Consultancy · Istanbul, Türkiye\n\n\nProduced ad-hoc analyses for public- and private-sector clients, including international organizations. Worked with research and client teams to define survey frameworks and recommendations, added systematic data-quality checks across concurrent studies, and turned raw survey data into clear visualizations for decision-makers.\n\n\n\n\n\n\nEducation\n\n\n\n\nOct 2022 – May 2025\n\n\nM.Sc., Project Management and Data Science\n\n\nHTW Berlin, Berlin, Germany\n\n\nThe thesis examined how data augmentation affects forest segmentation using aerial imagery and LiDAR. View the thesis project.\n\n\n\n\nSep 2011 – Jan 2019\n\n\nB.Sc., Molecular Biology and Genetics\n\n\nBoğaziçi University · Istanbul, Türkiye"
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
-    "title": "Aylin Gülüm",
-    "section": "Contact",
-    "text": "Contact\nEmail: aylinglm at pm dot me · GitHub · LinkedIn"
+    "title": "Aylin | Portfolio",
+    "section": "Get in touch",
+    "text": "Get in touch\n\n\n\nLET’S CONNECT\n\n\nHave a project or a question?\n\n\nInterested in discussing data, analytics, or applied AI? Get in touch by email or connect with me online.\n\naylinglm@pm.me ↗\n\n\nLinkedInConnect professionally\nGitHubExplore my projects\n\n\n\n\nExplore Selected work Background Look at a glance Beyond the work\n\n\nMade with Quarto"
+  },
+  {
+    "objectID": "journal.html",
+    "href": "journal.html",
+    "title": "Journal",
+    "section": "",
+    "text": "Papers, news, and ideas\n\n\n\nI’ll collect useful research, reporting, datasets, and notes here, with a short explanation of why each one caught my attention.\n\n\n\n\nFirst links coming soon"
+  },
+  {
+    "objectID": "journal.html#reading",
+    "href": "journal.html#reading",
+    "title": "Journal",
+    "section": "",
+    "text": "Papers, news, and ideas\n\n\n\nI’ll collect useful research, reporting, datasets, and notes here, with a short explanation of why each one caught my attention.\n\n\n\n\nFirst links coming soon"
+  },
+  {
+    "objectID": "journal.html#notes",
+    "href": "journal.html#notes",
+    "title": "Journal",
+    "section": "Notes",
+    "text": "Notes\n\nA small corner for notes on research, projects, and ideas I want to think through in public.\n\n\n\nFirst note coming soon"
   }
 ]

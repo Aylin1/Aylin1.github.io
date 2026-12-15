@@ -1,0 +1,113 @@
+---
+title: "Playground"
+description-meta: "Small interactive experiments in visual math and playful web design."
+page-layout: full
+toc: false
+---
+
+## A little playground
+
+<p class="section-intro">Small things to try, tweak, and be curious about. More experiments can live here over time.</p>
+
+<div class="playground-grid">
+<article class="play-card" data-widget="line-fit">
+<div class="play-card-copy">
+<p class="play-kicker">01 / Visual math</p>
+<h3>Can you fit the line?</h3>
+<p>Move the sliders and watch the line change. The points stay put; your job is to find a line that comes close.</p>
+</div>
+<figure class="math-figure">
+<svg class="math-chart" viewBox="0 0 640 360" role="img" aria-labelledby="fit-title fit-description">
+<title id="fit-title">Interactive line and data points</title>
+<desc id="fit-description">A scatterplot with ten fixed points and a line controlled by the slope and intercept sliders below.</desc>
+<defs>
+<clipPath id="fit-plot-clip"><rect x="58" y="24" width="562" height="276"></rect></clipPath>
+</defs>
+<rect class="chart-background" x="0" y="0" width="640" height="360" rx="14"></rect>
+<g class="chart-grid" aria-hidden="true">
+<line x1="58" y1="24" x2="58" y2="300"></line>
+<line x1="170.4" y1="24" x2="170.4" y2="300"></line>
+<line x1="282.8" y1="24" x2="282.8" y2="300"></line>
+<line x1="395.2" y1="24" x2="395.2" y2="300"></line>
+<line x1="507.6" y1="24" x2="507.6" y2="300"></line>
+<line x1="620" y1="24" x2="620" y2="300"></line>
+<line x1="58" y1="300" x2="620" y2="300"></line>
+<line x1="58" y1="244.8" x2="620" y2="244.8"></line>
+<line x1="58" y1="189.6" x2="620" y2="189.6"></line>
+<line x1="58" y1="134.4" x2="620" y2="134.4"></line>
+<line x1="58" y1="79.2" x2="620" y2="79.2"></line>
+<line x1="58" y1="24" x2="620" y2="24"></line>
+</g>
+<g class="chart-labels" aria-hidden="true">
+<text x="58" y="326">0</text><text x="170.4" y="326">2</text>
+<text x="282.8" y="326">4</text><text x="395.2" y="326">6</text>
+<text x="507.6" y="326">8</text><text x="620" y="326">10</text>
+<text x="42" y="304">0</text><text x="42" y="249">5</text>
+<text x="35" y="194">10</text><text x="35" y="139">15</text>
+<text x="35" y="84">20</text><text x="35" y="29">25</text>
+<text x="604" y="348">x</text><text x="16" y="18">y</text>
+</g>
+<g clip-path="url(#fit-plot-clip)">
+<path id="fit-line" class="fit-line" d="M58 255.84 L620 101.28"></path>
+<g id="fit-points" class="fit-points">
+<circle cx="102.96" cy="243.89" r="5"></circle>
+<circle cx="159.16" cy="219.46" r="5"></circle>
+<circle cx="209.72" cy="207.31" r="5"></circle>
+<circle cx="260.28" cy="181.87" r="5"></circle>
+<circle cx="310.84" cy="175.25" r="5"></circle>
+<circle cx="355.8" cy="141.02" r="5"></circle>
+<circle cx="417.64" cy="137.71" r="5"></circle>
+<circle cx="462.6" cy="111.19" r="5"></circle>
+<circle cx="518.8" cy="108.98" r="5"></circle>
+<circle cx="575" cy="79.2" r="5"></circle>
+</g>
+</g>
+</svg>
+</figure>
+<div class="math-controls">
+<div class="math-control">
+<label for="fit-slope">Slope <output id="fit-slope-value" for="fit-slope">1.4</output></label>
+<input id="fit-slope" type="range" min="0" max="2.5" step="0.1" value="1.4">
+</div>
+<div class="math-control">
+<label for="fit-intercept">Intercept <output id="fit-intercept-value" for="fit-intercept">4.0</output></label>
+<input id="fit-intercept" type="range" min="-5" max="10" step="0.5" value="4">
+</div>
+<p class="math-result" aria-live="polite">Root mean squared error: <output id="fit-error">0.00</output></p>
+<button class="demo-reset" id="fit-reset" type="button">Reset line</button>
+</div>
+</article>
+
+<article class="play-card pixel-card" data-widget="pixel-walker">
+<div class="play-card-copy">
+<p class="play-kicker">02 / Tiny world</p>
+<h3>Take a little walk</h3>
+<p>Help this tiny explorer wander around. Focus the world and use the arrow keys or WASD, or tap a direction.</p>
+</div>
+<div class="pixel-world" id="pixel-world" tabindex="0" role="group" aria-label="Pixel world. Use arrow keys or WASD to move the character.">
+<svg class="pixel-walker" id="pixel-walker" viewBox="0 0 16 20" aria-hidden="true">
+<rect x="5" y="1" width="7" height="2" fill="#172033"></rect>
+<rect x="4" y="3" width="9" height="4" fill="#f3c98b"></rect>
+<rect x="3" y="2" width="3" height="3" fill="#172033"></rect>
+<rect x="11" y="2" width="3" height="3" fill="#172033"></rect>
+<rect x="6" y="4" width="1" height="1" fill="#172033"></rect>
+<rect x="10" y="4" width="1" height="1" fill="#172033"></rect>
+<rect x="4" y="7" width="9" height="6" fill="#60a5fa"></rect>
+<rect x="2" y="8" width="2" height="5" fill="#f3c98b"></rect>
+<rect x="13" y="8" width="2" height="5" fill="#f3c98b"></rect>
+<rect x="5" y="13" width="3" height="5" fill="#c4b5fd"></rect>
+<rect x="9" y="13" width="3" height="5" fill="#c4b5fd"></rect>
+<rect x="4" y="18" width="4" height="2" fill="#172033"></rect>
+<rect x="9" y="18" width="4" height="2" fill="#172033"></rect>
+</svg>
+</div>
+<div class="pixel-controls" role="group" aria-label="Move the pixel character">
+<button type="button" data-move="up" aria-label="Move up">↑</button>
+<button type="button" data-move="left" aria-label="Move left">←</button>
+<button type="button" data-move="down" aria-label="Move down">↓</button>
+<button type="button" data-move="right" aria-label="Move right">→</button>
+</div>
+<p class="pixel-status" id="pixel-status" aria-live="polite">Your explorer is ready. Where to?</p>
+</article>
+
+</div>

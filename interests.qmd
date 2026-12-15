@@ -1,0 +1,28 @@
+---
+title: "Interests"
+description-meta: "Personal interests in responsible AI, environmental monitoring, robotics, and computer vision."
+page-layout: full
+toc: false
+---
+
+## Areas of Interest {#interests}
+
+<p class="section-intro">A few subjects I keep coming back to, from how technology affects people to how we understand the changing world around us.</p>
+
+<div class="interest-grid">
+<article class="interest-card">
+<p class="interest-kicker">People and technology</p>
+<h3>AI for good, and fair AI</h3>
+<p>I’m interested in fairness, equality, feminist AI, and how the choices behind a system affect the people it serves.</p>
+</article>
+<article class="interest-card">
+<p class="interest-kicker">Climate and nature</p>
+<h3>Environmental monitoring</h3>
+<p>I’m curious about using data and imagery to understand climate change, monitor landscapes, and spot environmental change.</p>
+</article>
+<article class="interest-card">
+<p class="interest-kicker">Machines that can see</p>
+<h3>Robotics and computer vision</h3>
+<p>Semantic segmentation and object detection are exciting to me because they help machines make sense of the places they move through.</p>
+</article>
+</div>

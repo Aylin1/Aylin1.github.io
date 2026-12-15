@@ -1,0 +1,75 @@
+---
+title: "Look at a glance"
+description-meta: "Applied methods and tools mapped to projects and professional experience."
+page-layout: full
+toc: false
+---
+
+<section class="methods-section" aria-labelledby="applied-methods">
+<p class="section-kicker">Methods &amp; tools</p>
+<h2 class="section-title" id="applied-methods">Applied methods</h2>
+<p class="section-intro">Methods and tools mapped to the projects and roles where they were applied.</p>
+
+<div class="methods-chart-shell">
+<table class="methods-chart">
+<caption class="visually-hidden">Practice areas, project evidence, methods, and tools</caption>
+<thead>
+<tr><th scope="col">Practice area</th><th scope="col">Project or role</th><th scope="col">Methods</th><th scope="col">Tools</th></tr>
+</thead>
+<tbody class="methods-group methods-group--data">
+<tr class="methods-row methods-row--data" data-area-index="01" data-area="Data analytics &amp; predictive ML">
+<th class="methods-area-cell" scope="rowgroup" rowspan="3"><span class="methods-area"><span>01</span>Data analytics &amp; predictive ML</span></th>
+<td data-label="Project or role"><a href="index.qmd#home-mobility-house">The Mobility House</a><span class="methods-context">Experience · EV aggregation</span></td>
+<td data-label="Methods"><p>Time-series analysis · KPI reporting</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>Python</li><li>SQL</li><li>Tableau</li><li>Grafana</li></ul></td>
+</tr>
+<tr class="methods-row methods-row--data" data-area-index="01" data-area="Data analytics &amp; predictive ML">
+<td data-label="Project or role"><a href="index.qmd#procurement-analysis">Textile supply chains</a><span class="methods-context">Project · public tenders and shipment records</span></td>
+<td data-label="Methods"><p>Organization-name matching · 180-day temporal filter · Geospatial mapping</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>Python</li></ul></td>
+</tr>
+<tr class="methods-row methods-row--data" data-area-index="01" data-area="Data analytics &amp; predictive ML">
+<td data-label="Project or role"><a href="index.qmd#secom-fault-detection">Equipment fault detection</a><span class="methods-context">Project · semiconductor sensor data</span></td>
+<td data-label="Methods"><p>Missing-value handling · Feature selection · PCA · Imbalanced classification</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>scikit-learn</li><li>XGBoost</li><li>Random Forest</li></ul></td>
+</tr>
+</tbody>
+<tbody class="methods-group methods-group--language">
+<tr class="methods-row methods-row--language" data-area-index="02" data-area="Language AI &amp; NLP">
+<th class="methods-area-cell" scope="rowgroup" rowspan="2"><span class="methods-area"><span>02</span>Language AI &amp; NLP</span></th>
+<td data-label="Project or role"><a href="index.qmd#ai-email-threat-triage">Email threat triage</a><span class="methods-context">Project · 3,960 emails evaluated</span></td>
+<td data-label="Methods"><p>Classification · Conformal uncertainty · RAG · OCR · Local LLM inference · Human-review routing</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>Python</li><li>XGBoost</li><li>Streamlit</li><li>Docker</li></ul></td>
+</tr>
+<tr class="methods-row methods-row--language" data-area-index="02" data-area="Language AI &amp; NLP">
+<td data-label="Project or role"><a href="index.qmd#tweet-hate-speech-classification">Hate-speech classification</a><span class="methods-context">Project · three-class text data</span></td>
+<td data-label="Methods"><p>Text classification · Macro-F1 model selection · Held-out evaluation</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>DistilBERT</li><li>RoBERTa</li><li>Hugging Face</li><li>Flask</li></ul></td>
+</tr>
+</tbody>
+<tbody class="methods-group methods-group--vision">
+<tr class="methods-row methods-row--vision" data-area-index="03" data-area="Computer vision">
+<th class="methods-area-cell" scope="rowgroup" rowspan="2"><span class="methods-area"><span>03</span>Computer vision</span></th>
+<td data-label="Project or role"><a href="index.qmd#railway-vegetation-segmentation">Railway vegetation segmentation</a><span class="methods-context">Project · RailSem19</span></td>
+<td data-label="Methods"><p>Text-prompted segmentation · Mask evaluation (IoU)</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>LangSAM</li><li>HRNet</li></ul></td>
+</tr>
+<tr class="methods-row methods-row--vision" data-area-index="03" data-area="Computer vision">
+<td data-label="Project or role"><a href="index.qmd#forest-segmentation">Forest segmentation</a><span class="methods-context">Thesis · RGBI imagery and LiDAR</span></td>
+<td data-label="Methods"><p>RGBI + LiDAR feature fusion · Segmentation comparison · Augmentation · IoU evaluation</p></td>
+<td data-label="Tools"><ul class="methods-tools"><li>U-Net</li><li>TensorFlow</li><li>PyTorch</li><li>OpenCV</li></ul></td>
+</tr>
+</tbody>
+</table>
+<div class="methods-additional">
+<strong>Additional tools</strong>
+<span>R · pandas · NumPy · MySQL · LangGraph · Ollama · Milvus · AWS · Git / GitHub</span>
+</div>
+</div>
+<p class="methods-languages"><strong>Languages</strong> Turkish · Native &nbsp;·&nbsp; English · Fluent &nbsp;·&nbsp; German · Basic</p>
+</section>
+
+<nav class="glance-next-links" aria-label="Continue exploring">
+<a href="index.qmd#projects">Selected work <span aria-hidden="true">↗</span></a>
+<a href="index.qmd#experience">Background <span aria-hidden="true">↗</span></a>
+</nav>
